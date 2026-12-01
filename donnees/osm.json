@@ -4813,8 +4813,8 @@
    "tel": null,
    "site": null,
    "horaires": null,
-   "lat": 34.799867,
-   "lon": 10.794168,
+   "lat": 34.79988,
+   "lon": 10.794182,
    "osm": "https://www.openstreetmap.org/node/6487612200"
   },
   {
@@ -5133,8 +5133,8 @@
    "tel": null,
    "site": null,
    "horaires": null,
-   "lat": 34.799411,
-   "lon": 10.783257,
+   "lat": 34.799423,
+   "lon": 10.78327,
    "osm": "https://www.openstreetmap.org/node/12182848844"
   },
   {
@@ -5149,8 +5149,8 @@
    "tel": null,
    "site": null,
    "horaires": null,
-   "lat": 34.799325,
-   "lon": 10.796086,
+   "lat": 34.799338,
+   "lon": 10.7961,
    "osm": "https://www.openstreetmap.org/node/10725107118"
   },
   {
@@ -6997,7 +6997,7 @@
    "id": "osm-n9872076745",
    "source": "osm",
    "metier": "patisserie",
-   "nom": "Pâtisserie Hachicha - حلويات حشيشة",
+   "nom": "Pâtisserie Hachicha",
    "nom_ar": null,
    "gouvernorat": "tunis",
    "ville": null,
