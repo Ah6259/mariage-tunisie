@@ -80,3 +80,5 @@ Répondre à Ahmed **en français**, simplement. Règles communes : `../../regle
   `tools/construire.mjs`, à modifier dans `annuaires/moteur/` du dépôt projets-ahmed) ; lien sur l'accueil (`.lien-comment`) et dans le pied
   de page de toutes les pages (`assets/page.js`). Test « FONCTIONS » dans `tools/test_site.mjs` : une fonction présente dans les pages mais
   absente de la page = test rouge = publication bloquée ; nouvelle fonction = une ligne dans `FONCTIONS` + son explication.
+
+- **03/12/2026 — position sur la carte** (moteur commun) : bouton « Placer ma boutique sur la carte » sous l'adresse des formulaires professionnels ; Leaflet local chargé au clic, tuiles OpenStreetMap ; lat / lng envoyés seulement si le pro les choisit. Détail : CLAUDE.md du moteur (annuaires/moteur/ de projets-ahmed).
