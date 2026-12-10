@@ -29,6 +29,7 @@
   "metiers": [
     {
       "id": "salle-des-fetes",
+      "noms": "salle (des |de )?f[êe]tes|espace (des )?f[êe]tes|salle de r[ée]ception|قاعة.{0,5}(ال)?(أفراح|افراح|حفلات)|فضاء.{0,5}(ال)?(أفراح|افراح|حفلات)",
       "osm": [
         "amenity=events_venue",
         "amenity=wedding_venue"
@@ -55,6 +56,7 @@
     },
     {
       "id": "photographe",
+      "noms": "photograph|studio photo|photo studio|ستوديو|استوديو|أستوديو|مصور",
       "osm": [
         "craft=photographer",
         "shop=photo"
@@ -81,6 +83,7 @@
     },
     {
       "id": "traiteur",
+      "noms": "traiteur|catering|ممون",
       "osm": [
         "craft=caterer"
       ],
@@ -106,6 +109,7 @@
     },
     {
       "id": "patisserie",
+      "noms": "p[âa]tisserie|مرطبات|حلويات",
       "osm": [
         "shop=pastry"
       ],
@@ -131,6 +135,7 @@
     },
     {
       "id": "coiffure-beaute",
+      "noms": "coiffure|coiffeur|coiffeuse|salon de beaut[ée]|institut de beaut[ée]|esth[ée]tique|حلاقة|تجميل",
       "osm": [
         "shop=hairdresser",
         "shop=beauty"
