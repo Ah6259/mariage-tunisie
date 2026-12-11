@@ -40,7 +40,7 @@ const GV = { ariana: ["Ariana", "أريانة"], beja: ["Béja", "باجة"], "b
 // § 82.9 (11/12/2026) : téléphone, WhatsApp OU adresse exacte ; ville seule sans téléphone = pas de fiche
 const contact = f => !!(f.tel || f.whatsapp || adresseExacte(f.adresse, [f.ville, ...(GV[f.gouvernorat] || [])]) || prosIds.includes(f.id));
 check("§ 82.9 : une adresse exacte suffit (sans téléphone), la ville / le gouvernorat / le code postal seuls ne suffisent pas",
-  adresseExacte("12 rue de Marseille", ["Tunis"]) && adresseExacte("شارع الحبيب بورقيبة عمدون", ["باجة"]) && adresseExacte("Route de Gabès km 4, Sfax", ["Sfax"])
+  adresseExacte("12 rue de Marseille", ["Tunis"]) && adresseExacte("شارع الحبيب بورقيبة عمدون", ["باجة"]) && adresseExacte("Route de Gabès km 4, Sfax", ["Sfax"]) && adresseExacte("rue 4853", ["سيدي حسين", "Tunis"])
   && !adresseExacte("Sfax", ["Sfax", "صفاقس"]) && !adresseExacte("La Marsa, Tunis", ["La Marsa", "Tunis"]) && !adresseExacte("Sfax 3000", ["Sfax"])
   && !adresseExacte("صفاقس", ["Sfax", "صفاقس"]) && !adresseExacte("", ["Tunis"]) && !adresseExacte("Tunisie", []));
 const sansContact = [...osm, ...manuels, ...inscrits, ...(existsSync(join(root, "donnees/importes.json")) ? JSON.parse(lire("donnees/importes.json")).fiches : [])].filter(f => !retraits.includes(f.id) && !contact(f));

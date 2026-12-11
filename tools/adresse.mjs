@@ -8,6 +8,8 @@ export function adresseExacte(adresse, lieux = []) {
   let a = " " + net(adresse) + " ";
   for (const l of [...lieux, "tunisie", "tunisia", "تونس", "الجمهورية التونسية"].map(net).filter(Boolean).sort((x, y) => y.length - x.length))
     a = a.split(" " + l + " ").join(" ");
+  // rue numérotée (« rue 4853 », « نهج 12 », « route de Gabès km 4 ») : une adresse exacte, même courte
+  if (/(^| )(rue|avenue|av|route|rte|km|cite|impasse|nahj|نهج|شارع|طريق|زنقة|حي|عمارة|immeuble|imm)( |$)/.test(a) && /\d/.test(a)) return true;
   a = a.replace(/\b\d{4}\b/g, " ").replace(/\s+/g, " ").trim();   // code postal seul : pas une adresse
   return a.replace(/ /g, "").length >= 4;
 }

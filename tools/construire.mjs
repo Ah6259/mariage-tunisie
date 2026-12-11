@@ -53,7 +53,11 @@ const distM = (a, b) => Math.hypot((a.lat - b.lat) * 111000, (a.lon - b.lon) * 1
 for (const f of toutes) {
   if (vus.has(f.id)) continue;
   const double = gardees.find(g => nomN(g.nom) === nomN(f.nom) && g.lat && f.lat && distM(g, f) < 300);
-  if (double) { for (const k of ["tel", "site", "horaires", "adresse", "ville", "nom_ar"]) if (!double[k] && f[k]) double[k] = f[k]; continue; }
+  if (double) { for (const k of ["tel", "site", "horaires", "adresse", "ville", "nom_ar"]) if (!double[k] && f[k]) double[k] = f[k];
+    // § 82.9 : le jumeau garde l'adresse EXACTE si la sienne n'est qu'une ville (sinon aucun des deux n'aurait de page)
+    const lieux = x => [x.ville, ...(G[x.gouvernorat] || []).slice(1)];
+    if (f.adresse && !adresseExacte(double.adresse, lieux(double)) && adresseExacte(f.adresse, lieux(f))) double.adresse = f.adresse;
+    continue; }
   vus.add(f.id); gardees.push(f);
 }
 /* ---------------- formule Pro (règles d'Ahmed du 06/10/2026) ----------------
