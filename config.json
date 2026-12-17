@@ -21,6 +21,20 @@
     "fr": "Annuaire gratuit des prestataires de mariage en Tunisie : salles des fêtes, photographes, traiteurs, pâtisseries, coiffure et beauté. Adresse, téléphone, WhatsApp et itinéraire, gouvernorat par gouvernorat. Sans inscription.",
     "ar": "دليل مجاني لمزودي خدمات العرس في تونس: قاعات الأفراح، المصورون، الممونون، الحلويات، الحلاقة والتجميل. العنوان والهاتف وواتساب والطريق، ولاية بولاية. دون تسجيل."
   },
+  "titre_court": {
+    "fr": [
+      "Prestataires de mariage en Tunisie,",
+      "par gouvernorat"
+    ],
+    "ar": [
+      "مزودو خدمات العرس في تونس،",
+      "حسب الولاية"
+    ]
+  },
+  "intro_courte": {
+    "fr": "Annuaire gratuit : salles des fêtes, photographes, traiteurs, pâtisseries, coiffure et beauté",
+    "ar": "دليل مجاني: قاعات الأفراح، المصورون، الممونون، الحلويات، الحلاقة والتجميل"
+  },
   "description": "Annuaire gratuit des prestataires de mariage en Tunisie par gouvernorat : salles des fêtes, photographes, traiteurs, pâtisseries, coiffure et beauté. En français et en arabe.",
   "couleur": "#B0306A",
   "couleur_fonce": "#7E1F4B",
