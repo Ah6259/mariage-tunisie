@@ -222,23 +222,6 @@
    "releve": "2026-12-21"
   },
   {
-   "id": "gmaps-patisserie-tunis-patisserie-maatouk",
-   "source": "web",
-   "metier": "patisserie",
-   "nom": "PATISSERIE Maatouk",
-   "nom_ar": null,
-   "gouvernorat": "tunis",
-   "ville": "Tunisia",
-   "adresse": "2 Ave. Mongi Slim, Nabeul 8000, Tunisia",
-   "tel": "25248054",
-   "site": null,
-   "horaires": null,
-   "lat": 36.449273,
-   "lon": 10.744374,
-   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJU_ZjcI2YAhMRgiE3yFZASis",
-   "releve": "2026-12-21"
-  },
-  {
    "id": "gmaps-photographe-tunis-studio-eline-by-ala-aroussi-cinematography",
    "source": "web",
    "metier": "photographe",

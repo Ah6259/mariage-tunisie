@@ -324,23 +324,6 @@
    "releve": "2026-12-21"
   },
   {
-   "id": "gmaps-salle-des-fetes-tunis-le-forum",
-   "source": "web",
-   "metier": "salle-des-fetes",
-   "nom": "LE FORUM",
-   "nom_ar": null,
-   "gouvernorat": "tunis",
-   "ville": "Tunisia",
-   "adresse": "Rue de la Feuille d'Érable, Tunis, Tunisia",
-   "tel": "71267267",
-   "site": null,
-   "horaires": null,
-   "lat": 36.844552,
-   "lon": 10.282943,
-   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJC2cX5MlK_RIRnPvvsoDZXoU",
-   "releve": "2026-12-21"
-  },
-  {
    "id": "gmaps-salle-des-fetes-tunis-salle-des-fetes-la-rosa",
    "source": "web",
    "metier": "salle-des-fetes",
