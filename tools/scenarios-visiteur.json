@@ -1,26 +1,26 @@
 [
  {
   "page": "",
-  "nom": "recherche par nom (« Amich Photographie ») : la fiche et son téléphone s'affichent",
+  "nom": "recherche par nom (« Abderrahmen Jaouadi Photography ») : la fiche et son téléphone s'affichent",
   "etapes": [
    {
     "sel": "#recherche",
-    "valeur": "Amich Photographie"
+    "valeur": "Abderrahmen Jaouadi Photography"
    }
   ],
   "lire": ".fiche-carte:not([hidden]) .fc-tel"
  },
  {
   "page": "",
-  "nom": "recherche par nom + gouvernorat (Monastir) : nombre de résultats",
+  "nom": "recherche par nom + gouvernorat (Kairouan) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-g",
-    "valeur": "monastir"
+    "valeur": "kairouan"
    },
    {
     "sel": "#recherche",
-    "valeur": "Amich Photographie"
+    "valeur": "Abderrahmen Jaouadi Photography"
    }
   ],
   "lire": "#compte",
@@ -30,11 +30,11 @@
  },
  {
   "page": "",
-  "nom": "recherche par gouvernorat (Monastir) : nombre de résultats",
+  "nom": "recherche par gouvernorat (Kairouan) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-g",
-    "valeur": "monastir"
+    "valeur": "kairouan"
    }
   ],
   "lire": "#compte",
@@ -51,8 +51,8 @@
   "croissant": true
  },
  {
-  "page": "metier/photographe/monastir/",
-  "nom": "métier (Photographes) + gouvernorat (Monastir) : nombre de résultats",
+  "page": "metier/photographe/kairouan/",
+  "nom": "métier (Photographes) + gouvernorat (Kairouan) : nombre de résultats",
   "lire": "#compte",
   "groupe": "metier",
   "ordre": 1,
@@ -75,18 +75,18 @@
   "croissant": true
  },
  {
-  "page": "gouvernorat/monastir/",
-  "nom": "page du gouvernorat (Monastir) : nombre de fiches affiché",
+  "page": "gouvernorat/kairouan/",
+  "nom": "page du gouvernorat (Kairouan) : nombre de fiches affiché",
   "lire": ".hero .intro"
  },
  {
-  "page": "fiche/web-monastir-amich-photographie/",
-  "nom": "fiche d'un professionnel (Amich Photographie) : bouton « Appeler » avec le numéro",
+  "page": "fiche/gmaps-photographe-kairouan-abderrahmen-jaouadi-photography/",
+  "nom": "fiche d'un professionnel (Abderrahmen Jaouadi Photography) : bouton « Appeler » avec le numéro",
   "lire": ".fiche a[data-clic=\"tel\"]"
  },
  {
-  "page": "metier/photographe/monastir/",
-  "nom": "page « Photographes à Monastir » : nombre de fiches affiché",
+  "page": "metier/photographe/kairouan/",
+  "nom": "page « Photographes à Kairouan » : nombre de fiches affiché",
   "lire": ".hero .intro"
  },
  {
