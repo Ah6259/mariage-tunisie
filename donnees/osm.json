@@ -967,6 +967,38 @@
    "etiq": "shop=pastry"
   },
   {
+   "id": "osm-n11110547681",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "AYA Pâtisserie",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.711129,
+   "lon": 10.175248,
+   "osm": "https://www.openstreetmap.org/node/11110547681"
+  },
+  {
+   "id": "osm-w1197503456",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "AYA Pâtisserie",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.711045,
+   "lon": 10.175363,
+   "osm": "https://www.openstreetmap.org/way/1197503456"
+  },
+  {
    "id": "osm-n10820479902",
    "source": "osm",
    "metier": "coiffure-beaute",
@@ -980,7 +1012,8 @@
    "horaires": null,
    "lat": 36.706661,
    "lon": 10.166722,
-   "osm": "https://www.openstreetmap.org/node/10820479902"
+   "osm": "https://www.openstreetmap.org/node/10820479902",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n10822926805",
@@ -996,7 +1029,8 @@
    "horaires": null,
    "lat": 36.705607,
    "lon": 10.163991,
-   "osm": "https://www.openstreetmap.org/node/10822926805"
+   "osm": "https://www.openstreetmap.org/node/10822926805",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n13246384941",
@@ -1012,7 +1046,8 @@
    "horaires": null,
    "lat": 36.739601,
    "lon": 10.302398,
-   "osm": "https://www.openstreetmap.org/node/13246384941"
+   "osm": "https://www.openstreetmap.org/node/13246384941",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n11140065337",
@@ -1028,7 +1063,8 @@
    "horaires": null,
    "lat": 36.703138,
    "lon": 10.160783,
-   "osm": "https://www.openstreetmap.org/node/11140065337"
+   "osm": "https://www.openstreetmap.org/node/11140065337",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n11143282921",
@@ -1044,7 +1080,8 @@
    "horaires": null,
    "lat": 36.695131,
    "lon": 10.166101,
-   "osm": "https://www.openstreetmap.org/node/11143282921"
+   "osm": "https://www.openstreetmap.org/node/11143282921",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n11142545832",
@@ -1060,7 +1097,8 @@
    "horaires": null,
    "lat": 36.696871,
    "lon": 10.162308,
-   "osm": "https://www.openstreetmap.org/node/11142545832"
+   "osm": "https://www.openstreetmap.org/node/11142545832",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n1323343471",
@@ -1076,7 +1114,8 @@
    "horaires": null,
    "lat": 36.774892,
    "lon": 10.227354,
-   "osm": "https://www.openstreetmap.org/node/1323343471"
+   "osm": "https://www.openstreetmap.org/node/1323343471",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n10816290966",
@@ -1092,7 +1131,8 @@
    "horaires": null,
    "lat": 36.70495,
    "lon": 10.168967,
-   "osm": "https://www.openstreetmap.org/node/10816290966"
+   "osm": "https://www.openstreetmap.org/node/10816290966",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n10779733525",
@@ -1108,7 +1148,8 @@
    "horaires": null,
    "lat": 36.704674,
    "lon": 10.169317,
-   "osm": "https://www.openstreetmap.org/node/10779733525"
+   "osm": "https://www.openstreetmap.org/node/10779733525",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n11076761715",
@@ -1124,7 +1165,24 @@
    "horaires": null,
    "lat": 36.703628,
    "lon": 10.177974,
-   "osm": "https://www.openstreetmap.org/node/11076761715"
+   "osm": "https://www.openstreetmap.org/node/11076761715",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-w678173193",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Espace Cherif Salle Des Fêtes",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.702362,
+   "lon": 10.295538,
+   "osm": "https://www.openstreetmap.org/way/678173193"
   },
   {
    "id": "osm-n11139751172",
@@ -1140,7 +1198,8 @@
    "horaires": null,
    "lat": 36.703144,
    "lon": 10.159178,
-   "osm": "https://www.openstreetmap.org/node/11139751172"
+   "osm": "https://www.openstreetmap.org/node/11139751172",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n10946684688",
@@ -1156,7 +1215,8 @@
    "horaires": null,
    "lat": 36.703943,
    "lon": 10.160721,
-   "osm": "https://www.openstreetmap.org/node/10946684688"
+   "osm": "https://www.openstreetmap.org/node/10946684688",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n4993983422",
@@ -1172,7 +1232,8 @@
    "horaires": null,
    "lat": 36.775109,
    "lon": 10.290648,
-   "osm": "https://www.openstreetmap.org/node/4993983422"
+   "osm": "https://www.openstreetmap.org/node/4993983422",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n4366610592",
@@ -1188,7 +1249,8 @@
    "horaires": null,
    "lat": 36.731952,
    "lon": 10.33555,
-   "osm": "https://www.openstreetmap.org/node/4366610592"
+   "osm": "https://www.openstreetmap.org/node/4366610592",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n10946697712",
@@ -1204,7 +1266,8 @@
    "horaires": null,
    "lat": 36.70518,
    "lon": 10.160046,
-   "osm": "https://www.openstreetmap.org/node/10946697712"
+   "osm": "https://www.openstreetmap.org/node/10946697712",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n10825272989",
@@ -1220,7 +1283,8 @@
    "horaires": null,
    "lat": 36.704323,
    "lon": 10.165003,
-   "osm": "https://www.openstreetmap.org/node/10825272989"
+   "osm": "https://www.openstreetmap.org/node/10825272989",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n11143282942",
@@ -1236,7 +1300,8 @@
    "horaires": null,
    "lat": 36.695443,
    "lon": 10.166426,
-   "osm": "https://www.openstreetmap.org/node/11143282942"
+   "osm": "https://www.openstreetmap.org/node/11143282942",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n11140065319",
@@ -1252,7 +1317,8 @@
    "horaires": null,
    "lat": 36.701704,
    "lon": 10.161233,
-   "osm": "https://www.openstreetmap.org/node/11140065319"
+   "osm": "https://www.openstreetmap.org/node/11140065319",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-n7459197220",
@@ -1268,7 +1334,8 @@
    "horaires": "Mo-Su 18:00-23:00",
    "lat": 36.746743,
    "lon": 10.305454,
-   "osm": "https://www.openstreetmap.org/node/7459197220"
+   "osm": "https://www.openstreetmap.org/node/7459197220",
+   "etiq": "cuisine=pizza;baguette_farcie;makloub craft=caterer"
   },
   {
    "id": "osm-w797554632",
@@ -1284,7 +1351,8 @@
    "horaires": "Mo-Su 18:00-23:00",
    "lat": 36.746747,
    "lon": 10.305457,
-   "osm": "https://www.openstreetmap.org/way/797554632"
+   "osm": "https://www.openstreetmap.org/way/797554632",
+   "etiq": "cuisine=pizza;baguette_farcie;Makloub craft=caterer"
   },
   {
    "id": "osm-n11139878972",
@@ -1300,7 +1368,8 @@
    "horaires": null,
    "lat": 36.701983,
    "lon": 10.157302,
-   "osm": "https://www.openstreetmap.org/node/11139878972"
+   "osm": "https://www.openstreetmap.org/node/11139878972",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5292665537",
@@ -1316,7 +1385,8 @@
    "horaires": "Mo-Su 08:00-20:00",
    "lat": 36.747078,
    "lon": 10.309781,
-   "osm": "https://www.openstreetmap.org/node/5292665537"
+   "osm": "https://www.openstreetmap.org/node/5292665537",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n11116244329",
@@ -1332,7 +1402,8 @@
    "horaires": null,
    "lat": 36.704598,
    "lon": 10.156676,
-   "osm": "https://www.openstreetmap.org/node/11116244329"
+   "osm": "https://www.openstreetmap.org/node/11116244329",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n6360282742",
@@ -1348,7 +1419,8 @@
    "horaires": null,
    "lat": 36.767125,
    "lon": 10.271154,
-   "osm": "https://www.openstreetmap.org/node/6360282742"
+   "osm": "https://www.openstreetmap.org/node/6360282742",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n11142072591",
@@ -1364,7 +1436,8 @@
    "horaires": null,
    "lat": 36.697568,
    "lon": 10.168373,
-   "osm": "https://www.openstreetmap.org/node/11142072591"
+   "osm": "https://www.openstreetmap.org/node/11142072591",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n11135863867",
@@ -1380,7 +1453,8 @@
    "horaires": null,
    "lat": 36.718185,
    "lon": 10.160612,
-   "osm": "https://www.openstreetmap.org/node/11135863867"
+   "osm": "https://www.openstreetmap.org/node/11135863867",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n5295854385",
@@ -1396,7 +1470,8 @@
    "horaires": null,
    "lat": 36.747534,
    "lon": 10.310164,
-   "osm": "https://www.openstreetmap.org/node/5295854385"
+   "osm": "https://www.openstreetmap.org/node/5295854385",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-w225989704",
@@ -1412,7 +1487,187 @@
    "horaires": null,
    "lat": 36.709579,
    "lon": 10.205727,
-   "osm": "https://www.openstreetmap.org/way/225989704"
+   "osm": "https://www.openstreetmap.org/way/225989704",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n4065765646",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisserie Hachicha",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.744478,
+   "lon": 10.306199,
+   "osm": "https://www.openstreetmap.org/node/4065765646",
+   "etiq": "shop=bakery"
+  },
+  {
+   "id": "osm-n5296029224",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisserie Plaisir sucré",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": "الزهراء",
+   "adresse": "نهج 1 جوان 1955",
+   "tel": "54859089",
+   "site": "https://www.facebook.com/P%C3%A2tisserie-Plaisir-sucr%C3%A9-1664305083849433/",
+   "horaires": null,
+   "lat": 36.747195,
+   "lon": 10.310203,
+   "osm": "https://www.openstreetmap.org/node/5296029224",
+   "etiq": "shop=convenience"
+  },
+  {
+   "id": "osm-n6314863750",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisseries Moez",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.793006,
+   "lon": 10.277052,
+   "osm": "https://www.openstreetmap.org/node/6314863750",
+   "etiq": "shop=bakery"
+  },
+  {
+   "id": "osm-w678173198",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fetes Amal 1",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.714426,
+   "lon": 10.262823,
+   "osm": "https://www.openstreetmap.org/way/678173198"
+  },
+  {
+   "id": "osm-w678173197",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle Des Fetes Dar Hamadi",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.714477,
+   "lon": 10.263416,
+   "osm": "https://www.openstreetmap.org/way/678173197"
+  },
+  {
+   "id": "osm-n11220365080",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "salle des fetes ganzaoui",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.692831,
+   "lon": 10.173837,
+   "osm": "https://www.openstreetmap.org/node/11220365080"
+  },
+  {
+   "id": "osm-w1200006310",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "salle des fetes ganzaoui",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.692747,
+   "lon": 10.17378,
+   "osm": "https://www.openstreetmap.org/way/1200006310"
+  },
+  {
+   "id": "osm-w678173196",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fêtes",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.717354,
+   "lon": 10.267438,
+   "osm": "https://www.openstreetmap.org/way/678173196"
+  },
+  {
+   "id": "osm-n6349896982",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fêtes Karim",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.685682,
+   "lon": 10.284785,
+   "osm": "https://www.openstreetmap.org/node/6349896982"
+  },
+  {
+   "id": "osm-w126506874",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fêtes minicipale",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.769332,
+   "lon": 10.237416,
+   "osm": "https://www.openstreetmap.org/way/126506874"
+  },
+  {
+   "id": "osm-n11154489214",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fêtes opéra",
+   "nom_ar": "قاعة أفراح أوبرا",
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.712189,
+   "lon": 10.149728,
+   "osm": "https://www.openstreetmap.org/node/11154489214"
   },
   {
    "id": "osm-n5291448318",
@@ -1428,7 +1683,8 @@
    "horaires": "Tu-Su",
    "lat": 36.74674,
    "lon": 10.311303,
-   "osm": "https://www.openstreetmap.org/node/5291448318"
+   "osm": "https://www.openstreetmap.org/node/5291448318",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5291794189",
@@ -1444,7 +1700,8 @@
    "horaires": "Tu-Su",
    "lat": 36.7471,
    "lon": 10.310579,
-   "osm": "https://www.openstreetmap.org/node/5291794189"
+   "osm": "https://www.openstreetmap.org/node/5291794189",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5292785609",
@@ -1460,7 +1717,8 @@
    "horaires": "Tu-Su",
    "lat": 36.746059,
    "lon": 10.311238,
-   "osm": "https://www.openstreetmap.org/node/5292785609"
+   "osm": "https://www.openstreetmap.org/node/5292785609",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-w547774382",
@@ -1476,7 +1734,8 @@
    "horaires": "Tu-Su 11:00-18:00",
    "lat": 36.744485,
    "lon": 10.314049,
-   "osm": "https://www.openstreetmap.org/way/547774382"
+   "osm": "https://www.openstreetmap.org/way/547774382",
+   "etiq": "operator=Amel Riahi shop=hairdresser"
   },
   {
    "id": "osm-n10832848385",
@@ -1492,7 +1751,8 @@
    "horaires": null,
    "lat": 36.709745,
    "lon": 10.170126,
-   "osm": "https://www.openstreetmap.org/node/10832848385"
+   "osm": "https://www.openstreetmap.org/node/10832848385",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5292698770",
@@ -1508,7 +1768,8 @@
    "horaires": null,
    "lat": 36.74653,
    "lon": 10.308415,
-   "osm": "https://www.openstreetmap.org/node/5292698770"
+   "osm": "https://www.openstreetmap.org/node/5292698770",
+   "etiq": "operator=Foued craft=photographer"
   },
   {
    "id": "osm-n11016920434",
@@ -1524,7 +1785,8 @@
    "horaires": null,
    "lat": 36.703861,
    "lon": 10.164447,
-   "osm": "https://www.openstreetmap.org/node/11016920434"
+   "osm": "https://www.openstreetmap.org/node/11016920434",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n11141934039",
@@ -1540,7 +1802,8 @@
    "horaires": null,
    "lat": 36.698842,
    "lon": 10.168735,
-   "osm": "https://www.openstreetmap.org/node/11141934039"
+   "osm": "https://www.openstreetmap.org/node/11141934039",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-n11142545848",
@@ -1556,7 +1819,8 @@
    "horaires": null,
    "lat": 36.695427,
    "lon": 10.165134,
-   "osm": "https://www.openstreetmap.org/node/11142545848"
+   "osm": "https://www.openstreetmap.org/node/11142545848",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n11140065310",
@@ -1572,7 +1836,8 @@
    "horaires": null,
    "lat": 36.700663,
    "lon": 10.161758,
-   "osm": "https://www.openstreetmap.org/node/11140065310"
+   "osm": "https://www.openstreetmap.org/node/11140065310",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n11139751158",
@@ -1588,7 +1853,8 @@
    "horaires": null,
    "lat": 36.703146,
    "lon": 10.157587,
-   "osm": "https://www.openstreetmap.org/node/11139751158"
+   "osm": "https://www.openstreetmap.org/node/11139751158",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n13255007729",
@@ -1604,7 +1870,73 @@
    "horaires": null,
    "lat": 36.781805,
    "lon": 10.226513,
-   "osm": "https://www.openstreetmap.org/node/13255007729"
+   "osm": "https://www.openstreetmap.org/node/13255007729",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-n11142545849",
+   "source": "osm",
+   "metier": "coiffure-beaute",
+   "nom": "فضاء هديل للكراء و التجميل",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.695367,
+   "lon": 10.165067,
+   "osm": "https://www.openstreetmap.org/node/11142545849",
+   "etiq": "shop=clothes"
+  },
+  {
+   "id": "osm-n11220408242",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "قاعة أفراح حنبعل",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.700175,
+   "lon": 10.160411,
+   "osm": "https://www.openstreetmap.org/node/11220408242"
+  },
+  {
+   "id": "osm-r16382655",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "قاعة أفراح حنبعل",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.700149,
+   "lon": 10.160524,
+   "osm": "https://www.openstreetmap.org/relation/16382655"
+  },
+  {
+   "id": "osm-n11116451249",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "قاعة الأفراح النافورة",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.71812,
+   "lon": 10.189296,
+   "osm": "https://www.openstreetmap.org/node/11116451249"
   },
   {
    "id": "osm-n11143282941",
@@ -1620,7 +1952,8 @@
    "horaires": null,
    "lat": 36.695723,
    "lon": 10.166037,
-   "osm": "https://www.openstreetmap.org/node/11143282941"
+   "osm": "https://www.openstreetmap.org/node/11143282941",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n10816284500",
@@ -1636,7 +1969,8 @@
    "horaires": null,
    "lat": 36.706524,
    "lon": 10.168246,
-   "osm": "https://www.openstreetmap.org/node/10816284500"
+   "osm": "https://www.openstreetmap.org/node/10816284500",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n11143282956",
@@ -1652,7 +1986,8 @@
    "horaires": null,
    "lat": 36.696163,
    "lon": 10.167107,
-   "osm": "https://www.openstreetmap.org/node/11143282956"
+   "osm": "https://www.openstreetmap.org/node/11143282956",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-n11142474754",
@@ -1668,7 +2003,8 @@
    "horaires": null,
    "lat": 36.69966,
    "lon": 10.166375,
-   "osm": "https://www.openstreetmap.org/node/11142474754"
+   "osm": "https://www.openstreetmap.org/node/11142474754",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-w467427131",
@@ -1684,7 +2020,8 @@
    "horaires": null,
    "lat": 37.205315,
    "lon": 9.753915,
-   "osm": "https://www.openstreetmap.org/way/467427131"
+   "osm": "https://www.openstreetmap.org/way/467427131",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-w467427128",
@@ -1700,7 +2037,8 @@
    "horaires": null,
    "lat": 37.202998,
    "lon": 9.755524,
-   "osm": "https://www.openstreetmap.org/way/467427128"
+   "osm": "https://www.openstreetmap.org/way/467427128",
+   "etiq": "operator=الحلاق منير shop=hairdresser"
   },
   {
    "id": "osm-n13625551902",
@@ -1716,7 +2054,8 @@
    "horaires": null,
    "lat": 37.041622,
    "lon": 9.66211,
-   "osm": "https://www.openstreetmap.org/node/13625551902"
+   "osm": "https://www.openstreetmap.org/node/13625551902",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-w789082707",
@@ -1735,6 +2074,23 @@
    "osm": "https://www.openstreetmap.org/way/789082707"
   },
   {
+   "id": "osm-n11259961337",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie Boulangerie Hedil",
+   "nom_ar": null,
+   "gouvernorat": "bizerte",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 37.167408,
+   "lon": 10.177369,
+   "osm": "https://www.openstreetmap.org/node/11259961337",
+   "etiq": "shop=bakery"
+  },
+  {
    "id": "osm-n11246995352",
    "source": "osm",
    "metier": "patisserie",
@@ -1748,7 +2104,8 @@
    "horaires": null,
    "lat": 37.287025,
    "lon": 9.865465,
-   "osm": "https://www.openstreetmap.org/node/11246995352"
+   "osm": "https://www.openstreetmap.org/node/11246995352",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n5055863025",
@@ -1764,7 +2121,8 @@
    "horaires": null,
    "lat": 37.156674,
    "lon": 9.789196,
-   "osm": "https://www.openstreetmap.org/node/5055863025"
+   "osm": "https://www.openstreetmap.org/node/5055863025",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-n10101004020",
@@ -1780,7 +2138,24 @@
    "horaires": "Mo-Su 10:00-21:00",
    "lat": 37.296903,
    "lon": 9.867674,
-   "osm": "https://www.openstreetmap.org/node/10101004020"
+   "osm": "https://www.openstreetmap.org/node/10101004020",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-n6289331997",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisserie Cafétéria Faouzi Jemili",
+   "nom_ar": null,
+   "gouvernorat": "bizerte",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 37.269177,
+   "lon": 9.87191,
+   "osm": "https://www.openstreetmap.org/node/6289331997"
   },
   {
    "id": "osm-n6289332034",
@@ -1796,7 +2171,24 @@
    "horaires": null,
    "lat": 37.27468,
    "lon": 9.875659,
-   "osm": "https://www.openstreetmap.org/node/6289332034"
+   "osm": "https://www.openstreetmap.org/node/6289332034",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-w1359648540",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de fêtes",
+   "nom_ar": null,
+   "gouvernorat": "bizerte",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 37.187279,
+   "lon": 10.185937,
+   "osm": "https://www.openstreetmap.org/way/1359648540"
   },
   {
    "id": "osm-w697864992",
@@ -2056,22 +2448,6 @@
    "lat": 35.851989,
    "lon": 9.589436,
    "osm": "https://www.openstreetmap.org/node/12526658333"
-  },
-  {
-   "id": "osm-n12526702341",
-   "source": "osm",
-   "metier": "salle-des-fetes",
-   "nom": "Salle des fêtes",
-   "nom_ar": null,
-   "gouvernorat": "kairouan",
-   "ville": null,
-   "adresse": null,
-   "tel": null,
-   "site": null,
-   "horaires": null,
-   "lat": 35.851989,
-   "lon": 9.589436,
-   "osm": "https://www.openstreetmap.org/node/12526702341"
   },
   {
    "id": "osm-n12389226578",
@@ -2732,7 +3108,8 @@
    "horaires": null,
    "lat": 36.830424,
    "lon": 10.09622,
-   "osm": "https://www.openstreetmap.org/node/4394908101"
+   "osm": "https://www.openstreetmap.org/node/4394908101",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5171178723",
@@ -2748,7 +3125,8 @@
    "horaires": null,
    "lat": 36.835745,
    "lon": 10.093345,
-   "osm": "https://www.openstreetmap.org/node/5171178723"
+   "osm": "https://www.openstreetmap.org/node/5171178723",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n6004901297",
@@ -2764,7 +3142,8 @@
    "horaires": "Mo-Fr 08:30-20:00, Tu-Su 08:00-15:00; Sa 08:00-12:00",
    "lat": 36.832259,
    "lon": 10.08881,
-   "osm": "https://www.openstreetmap.org/node/6004901297"
+   "osm": "https://www.openstreetmap.org/node/6004901297",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-n14161996428",
@@ -2780,7 +3159,8 @@
    "horaires": null,
    "lat": 36.809093,
    "lon": 10.09814,
-   "osm": "https://www.openstreetmap.org/node/14161996428"
+   "osm": "https://www.openstreetmap.org/node/14161996428",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-w665454128",
@@ -2796,7 +3176,8 @@
    "horaires": null,
    "lat": 36.823741,
    "lon": 10.073563,
-   "osm": "https://www.openstreetmap.org/way/665454128"
+   "osm": "https://www.openstreetmap.org/way/665454128",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-w665566172",
@@ -2812,7 +3193,8 @@
    "horaires": null,
    "lat": 36.823314,
    "lon": 10.076103,
-   "osm": "https://www.openstreetmap.org/way/665566172"
+   "osm": "https://www.openstreetmap.org/way/665566172",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n6004901301",
@@ -2828,7 +3210,42 @@
    "horaires": null,
    "lat": 36.832401,
    "lon": 10.087729,
-   "osm": "https://www.openstreetmap.org/node/6004901301"
+   "osm": "https://www.openstreetmap.org/node/6004901301",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n6216297203",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "patisserie",
+   "nom_ar": null,
+   "gouvernorat": "la-manouba",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.818044,
+   "lon": 10.095324,
+   "osm": "https://www.openstreetmap.org/node/6216297203",
+   "etiq": "shop=bakery"
+  },
+  {
+   "id": "osm-n6216297204",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "patisserie",
+   "nom_ar": null,
+   "gouvernorat": "la-manouba",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.818285,
+   "lon": 10.095376,
+   "osm": "https://www.openstreetmap.org/node/6216297204",
+   "etiq": "shop=bakery"
   },
   {
    "id": "osm-n6004901307",
@@ -2844,7 +3261,8 @@
    "horaires": null,
    "lat": 36.832712,
    "lon": 10.088603,
-   "osm": "https://www.openstreetmap.org/node/6004901307"
+   "osm": "https://www.openstreetmap.org/node/6004901307",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-w665454069",
@@ -2860,7 +3278,8 @@
    "horaires": null,
    "lat": 36.822496,
    "lon": 10.075312,
-   "osm": "https://www.openstreetmap.org/way/665454069"
+   "osm": "https://www.openstreetmap.org/way/665454069",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-w664737458",
@@ -2876,7 +3295,88 @@
    "horaires": null,
    "lat": 36.824346,
    "lon": 10.082826,
-   "osm": "https://www.openstreetmap.org/way/664737458"
+   "osm": "https://www.openstreetmap.org/way/664737458",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n6293396634",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "salle de fetes Nour",
+   "nom_ar": null,
+   "gouvernorat": "la-manouba",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.82421,
+   "lon": 10.098434,
+   "osm": "https://www.openstreetmap.org/node/6293396634"
+  },
+  {
+   "id": "osm-n6873256085",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de fête la rosa",
+   "nom_ar": "قاعة الافراح لاروزا",
+   "gouvernorat": "la-manouba",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.807871,
+   "lon": 10.092077,
+   "osm": "https://www.openstreetmap.org/node/6873256085"
+  },
+  {
+   "id": "osm-n2716463397",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle Des Fetes Hawa",
+   "nom_ar": null,
+   "gouvernorat": "la-manouba",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.822392,
+   "lon": 10.075985,
+   "osm": "https://www.openstreetmap.org/node/2716463397"
+  },
+  {
+   "id": "osm-w629307273",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fêtes",
+   "nom_ar": null,
+   "gouvernorat": "la-manouba",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.823581,
+   "lon": 10.095288,
+   "osm": "https://www.openstreetmap.org/way/629307273"
+  },
+  {
+   "id": "osm-w665649043",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "salle des fêtes",
+   "nom_ar": null,
+   "gouvernorat": "la-manouba",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.830916,
+   "lon": 10.071547,
+   "osm": "https://www.openstreetmap.org/way/665649043"
   },
   {
    "id": "osm-w665566126",
@@ -2892,7 +3392,25 @@
    "horaires": null,
    "lat": 36.824248,
    "lon": 10.076986,
-   "osm": "https://www.openstreetmap.org/way/665566126"
+   "osm": "https://www.openstreetmap.org/way/665566126",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-n5895142450",
+   "source": "osm",
+   "metier": "photographe",
+   "nom": "محمد مصور",
+   "nom_ar": "محمد مصور",
+   "gouvernorat": "la-manouba",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.832465,
+   "lon": 10.088804,
+   "osm": "https://www.openstreetmap.org/node/5895142450",
+   "etiq": "craft=photographic_laboratory"
   },
   {
    "id": "osm-n12339541736",
@@ -2989,7 +3507,8 @@
    "horaires": null,
    "lat": 33.883422,
    "lon": 10.855773,
-   "osm": "https://www.openstreetmap.org/node/13097652097"
+   "osm": "https://www.openstreetmap.org/node/13097652097",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-w990345033",
@@ -3005,7 +3524,8 @@
    "horaires": null,
    "lat": 33.818741,
    "lon": 10.859849,
-   "osm": "https://www.openstreetmap.org/way/990345033"
+   "osm": "https://www.openstreetmap.org/way/990345033",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n13322371559",
@@ -3021,7 +3541,8 @@
    "horaires": null,
    "lat": 33.877316,
    "lon": 10.858054,
-   "osm": "https://www.openstreetmap.org/node/13322371559"
+   "osm": "https://www.openstreetmap.org/node/13322371559",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n6505431509",
@@ -3037,7 +3558,8 @@
    "horaires": null,
    "lat": 33.85075,
    "lon": 10.953732,
-   "osm": "https://www.openstreetmap.org/node/6505431509"
+   "osm": "https://www.openstreetmap.org/node/6505431509",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n13606741992",
@@ -3053,7 +3575,8 @@
    "horaires": null,
    "lat": 33.818102,
    "lon": 10.970818,
-   "osm": "https://www.openstreetmap.org/node/13606741992"
+   "osm": "https://www.openstreetmap.org/node/13606741992",
+   "etiq": "operator=Gourmandise shop=pastry"
   },
   {
    "id": "osm-n12839209790",
@@ -3069,7 +3592,25 @@
    "horaires": null,
    "lat": 33.811415,
    "lon": 10.990312,
-   "osm": "https://www.openstreetmap.org/node/12839209790"
+   "osm": "https://www.openstreetmap.org/node/12839209790",
+   "etiq": "operator=فهد الشامي shop=pastry"
+  },
+  {
+   "id": "osm-n5482883477",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie Amira",
+   "nom_ar": null,
+   "gouvernorat": "medenine",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.876526,
+   "lon": 10.857133,
+   "osm": "https://www.openstreetmap.org/node/5482883477",
+   "etiq": "shop=bakery"
   },
   {
    "id": "osm-n5121858723",
@@ -3085,7 +3626,8 @@
    "horaires": null,
    "lat": 33.851553,
    "lon": 10.985571,
-   "osm": "https://www.openstreetmap.org/node/5121858723"
+   "osm": "https://www.openstreetmap.org/node/5121858723",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n5121878621",
@@ -3101,7 +3643,8 @@
    "horaires": null,
    "lat": 33.85148,
    "lon": 10.985703,
-   "osm": "https://www.openstreetmap.org/node/5121878621"
+   "osm": "https://www.openstreetmap.org/node/5121878621",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n13239128693",
@@ -3117,7 +3660,8 @@
    "horaires": null,
    "lat": 33.807296,
    "lon": 10.989487,
-   "osm": "https://www.openstreetmap.org/node/13239128693"
+   "osm": "https://www.openstreetmap.org/node/13239128693",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n14103544537",
@@ -3133,7 +3677,8 @@
    "horaires": "Mo-Su",
    "lat": 33.33525,
    "lon": 10.487368,
-   "osm": "https://www.openstreetmap.org/node/14103544537"
+   "osm": "https://www.openstreetmap.org/node/14103544537",
+   "etiq": "operator=نجيب shop=hairdresser"
   },
   {
    "id": "osm-n6250017485",
@@ -3149,7 +3694,8 @@
    "horaires": null,
    "lat": 33.806193,
    "lon": 10.987895,
-   "osm": "https://www.openstreetmap.org/node/6250017485"
+   "osm": "https://www.openstreetmap.org/node/6250017485",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n7656186299",
@@ -3165,7 +3711,8 @@
    "horaires": null,
    "lat": 33.879464,
    "lon": 10.854718,
-   "osm": "https://www.openstreetmap.org/node/7656186299"
+   "osm": "https://www.openstreetmap.org/node/7656186299",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n14103544538",
@@ -3181,7 +3728,42 @@
    "horaires": null,
    "lat": 33.337574,
    "lon": 10.48601,
-   "osm": "https://www.openstreetmap.org/node/14103544538"
+   "osm": "https://www.openstreetmap.org/node/14103544538",
+   "etiq": "operator=فهمي shop=hairdresser"
+  },
+  {
+   "id": "osm-n14125819796",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات مطاوع",
+   "nom_ar": null,
+   "gouvernorat": "medenine",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.340345,
+   "lon": 10.487374,
+   "osm": "https://www.openstreetmap.org/node/14125819796",
+   "etiq": "shop=bakery"
+  },
+  {
+   "id": "osm-n2335910732",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Boulangerie Patisserie Memmi 2",
+   "nom_ar": null,
+   "gouvernorat": "monastir",
+   "ville": "Ksar Helal",
+   "adresse": "Avenue Hadj Ali Soua",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.65159,
+   "lon": 10.889678,
+   "osm": "https://www.openstreetmap.org/node/2335910732",
+   "etiq": "shop=bakery"
   },
   {
    "id": "osm-n11061466829",
@@ -3197,7 +3779,8 @@
    "horaires": null,
    "lat": 35.687164,
    "lon": 10.842576,
-   "osm": "https://www.openstreetmap.org/node/11061466829"
+   "osm": "https://www.openstreetmap.org/node/11061466829",
+   "etiq": "operator=Zoubaier Chouba shop=hairdresser"
   },
   {
    "id": "osm-n4930501823",
@@ -3213,7 +3796,8 @@
    "horaires": "Tu-Su 08:00-22:00",
    "lat": 35.67023,
    "lon": 10.890586,
-   "osm": "https://www.openstreetmap.org/node/4930501823"
+   "osm": "https://www.openstreetmap.org/node/4930501823",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n3085504095",
@@ -3229,7 +3813,8 @@
    "horaires": null,
    "lat": 35.665811,
    "lon": 10.892648,
-   "osm": "https://www.openstreetmap.org/node/3085504095"
+   "osm": "https://www.openstreetmap.org/node/3085504095",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n3085506998",
@@ -3245,7 +3830,8 @@
    "horaires": null,
    "lat": 35.667239,
    "lon": 10.892528,
-   "osm": "https://www.openstreetmap.org/node/3085506998"
+   "osm": "https://www.openstreetmap.org/node/3085506998",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n3085518525",
@@ -3261,7 +3847,8 @@
    "horaires": null,
    "lat": 35.668036,
    "lon": 10.893509,
-   "osm": "https://www.openstreetmap.org/node/3085518525"
+   "osm": "https://www.openstreetmap.org/node/3085518525",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n3085521267",
@@ -3277,7 +3864,8 @@
    "horaires": null,
    "lat": 35.669329,
    "lon": 10.891209,
-   "osm": "https://www.openstreetmap.org/node/3085521267"
+   "osm": "https://www.openstreetmap.org/node/3085521267",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n3085521266",
@@ -3293,7 +3881,8 @@
    "horaires": null,
    "lat": 35.669056,
    "lon": 10.891008,
-   "osm": "https://www.openstreetmap.org/node/3085521266"
+   "osm": "https://www.openstreetmap.org/node/3085521266",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n3559980375",
@@ -3309,7 +3898,8 @@
    "horaires": null,
    "lat": 35.675661,
    "lon": 10.835645,
-   "osm": "https://www.openstreetmap.org/node/3559980375"
+   "osm": "https://www.openstreetmap.org/node/3559980375",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n3559981993",
@@ -3325,7 +3915,8 @@
    "horaires": null,
    "lat": 35.67682,
    "lon": 10.836423,
-   "osm": "https://www.openstreetmap.org/node/3559981993"
+   "osm": "https://www.openstreetmap.org/node/3559981993",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n11302301170",
@@ -3341,7 +3932,8 @@
    "horaires": null,
    "lat": 35.567656,
    "lon": 10.807814,
-   "osm": "https://www.openstreetmap.org/node/11302301170"
+   "osm": "https://www.openstreetmap.org/node/11302301170",
+   "etiq": "operator=CHELBI Med Ali craft=photographer"
   },
   {
    "id": "osm-w1197826728",
@@ -3437,7 +4029,8 @@
    "horaires": null,
    "lat": 35.687172,
    "lon": 10.8427,
-   "osm": "https://www.openstreetmap.org/node/11061467325"
+   "osm": "https://www.openstreetmap.org/node/11061467325",
+   "etiq": "operator=Asharaf shop=hairdresser"
   },
   {
    "id": "osm-n5277613734",
@@ -3453,7 +4046,24 @@
    "horaires": null,
    "lat": 35.765167,
    "lon": 10.825521,
-   "osm": "https://www.openstreetmap.org/node/5277613734"
+   "osm": "https://www.openstreetmap.org/node/5277613734",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-w126194367",
+   "source": "osm",
+   "metier": "traiteur",
+   "nom": "Nouvel Air Catering",
+   "nom_ar": null,
+   "gouvernorat": "monastir",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.760726,
+   "lon": 10.726395,
+   "osm": "https://www.openstreetmap.org/way/126194367"
   },
   {
    "id": "osm-n11061390323",
@@ -3469,7 +4079,41 @@
    "horaires": "Mo-Su 09:00-19:30",
    "lat": 35.684001,
    "lon": 10.841869,
-   "osm": "https://www.openstreetmap.org/node/11061390323"
+   "osm": "https://www.openstreetmap.org/node/11061390323",
+   "etiq": "shop=beauty"
+  },
+  {
+   "id": "osm-w1061087839",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie Amanda",
+   "nom_ar": null,
+   "gouvernorat": "monastir",
+   "ville": null,
+   "adresse": "QQHX+34F، Route de la Falaise، hedi nouira",
+   "tel": "50096607",
+   "site": null,
+   "horaires": "Mo-Su 06:30-19:30",
+   "lat": 35.777706,
+   "lon": 10.797823,
+   "osm": "https://www.openstreetmap.org/way/1061087839"
+  },
+  {
+   "id": "osm-n2320450015",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie Farès",
+   "nom_ar": null,
+   "gouvernorat": "monastir",
+   "ville": "Ksar Helal",
+   "adresse": "Avenue Hadj Ali Soua",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.652577,
+   "lon": 10.889527,
+   "osm": "https://www.openstreetmap.org/node/2320450015",
+   "etiq": "shop=bakery"
   },
   {
    "id": "osm-n11061378079",
@@ -3485,7 +4129,25 @@
    "horaires": null,
    "lat": 35.685226,
    "lon": 10.842132,
-   "osm": "https://www.openstreetmap.org/node/11061378079"
+   "osm": "https://www.openstreetmap.org/node/11061378079",
+   "etiq": "cuisine=regional shop=pastry"
+  },
+  {
+   "id": "osm-n3718579495",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie Memmi 1",
+   "nom_ar": null,
+   "gouvernorat": "monastir",
+   "ville": "قصر هلال",
+   "adresse": "شارع الحبيب بورقيبة",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.643022,
+   "lon": 10.890316,
+   "osm": "https://www.openstreetmap.org/node/3718579495",
+   "etiq": "operator=El Memmi shop=bakery"
   },
   {
    "id": "osm-n3085527737",
@@ -3501,7 +4163,8 @@
    "horaires": null,
    "lat": 35.669223,
    "lon": 10.889055,
-   "osm": "https://www.openstreetmap.org/node/3085527737"
+   "osm": "https://www.openstreetmap.org/node/3085527737",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n3085507002",
@@ -3517,7 +4180,8 @@
    "horaires": null,
    "lat": 35.66605,
    "lon": 10.892233,
-   "osm": "https://www.openstreetmap.org/node/3085507002"
+   "osm": "https://www.openstreetmap.org/node/3085507002",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n6699159391",
@@ -3533,7 +4197,8 @@
    "horaires": null,
    "lat": 35.634851,
    "lon": 10.972407,
-   "osm": "https://www.openstreetmap.org/node/6699159391"
+   "osm": "https://www.openstreetmap.org/node/6699159391",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n11146013005",
@@ -3549,7 +4214,8 @@
    "horaires": null,
    "lat": 35.666791,
    "lon": 10.887177,
-   "osm": "https://www.openstreetmap.org/node/11146013005"
+   "osm": "https://www.openstreetmap.org/node/11146013005",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n12376807474",
@@ -3565,7 +4231,25 @@
    "horaires": null,
    "lat": 35.774425,
    "lon": 10.828015,
-   "osm": "https://www.openstreetmap.org/node/12376807474"
+   "osm": "https://www.openstreetmap.org/node/12376807474",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n3030463436",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisserie Mili",
+   "nom_ar": null,
+   "gouvernorat": "monastir",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.755582,
+   "lon": 10.706109,
+   "osm": "https://www.openstreetmap.org/node/3030463436",
+   "etiq": "shop=bakery"
   },
   {
    "id": "osm-n6419406142",
@@ -3581,7 +4265,8 @@
    "horaires": null,
    "lat": 35.779602,
    "lon": 10.813774,
-   "osm": "https://www.openstreetmap.org/node/6419406142"
+   "osm": "https://www.openstreetmap.org/node/6419406142",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-w672545289",
@@ -3614,6 +4299,38 @@
    "lat": 35.669418,
    "lon": 10.871854,
    "osm": "https://www.openstreetmap.org/node/6743171715"
+  },
+  {
+   "id": "osm-n4070782810",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fêtes EL HABIB",
+   "nom_ar": null,
+   "gouvernorat": "monastir",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.654458,
+   "lon": 10.888493,
+   "osm": "https://www.openstreetmap.org/node/4070782810"
+  },
+  {
+   "id": "osm-n11071955242",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fêtes Karim",
+   "nom_ar": null,
+   "gouvernorat": "monastir",
+   "ville": null,
+   "adresse": "Avenue Hadj Ali Soua",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.659444,
+   "lon": 10.891208,
+   "osm": "https://www.openstreetmap.org/node/11071955242"
   },
   {
    "id": "osm-n12994229783",
@@ -3696,6 +4413,23 @@
    "osm": "https://www.openstreetmap.org/way/1194328389"
   },
   {
+   "id": "osm-n14000588609",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fêtes Mozart",
+   "nom_ar": "قاعة الأفراح موزارت",
+   "gouvernorat": "monastir",
+   "ville": "Moknine",
+   "adresse": "Rond Point Route Ceinture",
+   "tel": "27200006",
+   "site": "https://www.mozart.tn/",
+   "horaires": "Mo-Su 08:00-01:00",
+   "lat": 35.604519,
+   "lon": 10.889686,
+   "osm": "https://www.openstreetmap.org/node/14000588609",
+   "etiq": "operator=Privé"
+  },
+  {
    "id": "osm-w1548302635",
    "source": "osm",
    "metier": "salle-des-fetes",
@@ -3725,7 +4459,8 @@
    "horaires": null,
    "lat": 35.668655,
    "lon": 10.891389,
-   "osm": "https://www.openstreetmap.org/node/3077484456"
+   "osm": "https://www.openstreetmap.org/node/3077484456",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n11061483312",
@@ -3741,7 +4476,8 @@
    "horaires": null,
    "lat": 35.684291,
    "lon": 10.841794,
-   "osm": "https://www.openstreetmap.org/node/11061483312"
+   "osm": "https://www.openstreetmap.org/node/11061483312",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n5300078923",
@@ -3757,7 +4493,8 @@
    "horaires": "Mo-Su 09:00-21:00",
    "lat": 35.641798,
    "lon": 10.965484,
-   "osm": "https://www.openstreetmap.org/node/5300078923"
+   "osm": "https://www.openstreetmap.org/node/5300078923",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5300078927",
@@ -3773,7 +4510,8 @@
    "horaires": "Mo-Sa 08:00-18:00",
    "lat": 35.642716,
    "lon": 10.966937,
-   "osm": "https://www.openstreetmap.org/node/5300078927"
+   "osm": "https://www.openstreetmap.org/node/5300078927",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5303391001",
@@ -3789,7 +4527,8 @@
    "horaires": "Mo-Su 10:00-22:00",
    "lat": 35.636902,
    "lon": 10.955695,
-   "osm": "https://www.openstreetmap.org/node/5303391001"
+   "osm": "https://www.openstreetmap.org/node/5303391001",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5300682135",
@@ -3805,7 +4544,8 @@
    "horaires": "Mo-Su 09:00-21:00",
    "lat": 35.751626,
    "lon": 10.712282,
-   "osm": "https://www.openstreetmap.org/node/5300682135"
+   "osm": "https://www.openstreetmap.org/node/5300682135",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-n5300157659",
@@ -3821,7 +4561,8 @@
    "horaires": "Mo-Su 09:00-21:00",
    "lat": 35.642926,
    "lon": 10.964559,
-   "osm": "https://www.openstreetmap.org/node/5300157659"
+   "osm": "https://www.openstreetmap.org/node/5300157659",
+   "etiq": "operator=كمال بلقاسم shop=photo"
   },
   {
    "id": "osm-n11178685644",
@@ -3837,7 +4578,8 @@
    "horaires": null,
    "lat": 35.645791,
    "lon": 10.895116,
-   "osm": "https://www.openstreetmap.org/node/11178685644"
+   "osm": "https://www.openstreetmap.org/node/11178685644",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6088859397",
@@ -5226,6 +5968,74 @@
    "etiq": "operator=أميرة الصيادي shop=hairdresser"
   },
   {
+   "id": "osm-n6499486440",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Boulangerie Ben Ayed",
+   "nom_ar": "مخبزة و مرطبات بن عياد",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.773712,
+   "lon": 10.790348,
+   "osm": "https://www.openstreetmap.org/node/6499486440",
+   "etiq": "shop=bakery"
+  },
+  {
+   "id": "osm-n6627558929",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Boulangerie et Pâtisserie Frikha",
+   "nom_ar": "مخبزة ومرطبات الفريخة",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.801433,
+   "lon": 10.761024,
+   "osm": "https://www.openstreetmap.org/node/6627558929",
+   "etiq": "shop=bakery"
+  },
+  {
+   "id": "osm-n12076725260",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Boulangerie Patisserie",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.799123,
+   "lon": 10.783438,
+   "osm": "https://www.openstreetmap.org/node/12076725260",
+   "etiq": "shop=bakery"
+  },
+  {
+   "id": "osm-n6495722028",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Boulangerie Pâtisserie Abid",
+   "nom_ar": "مخبزة و مرطبات عبيد",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.804848,
+   "lon": 10.78538,
+   "osm": "https://www.openstreetmap.org/node/6495722028",
+   "etiq": "shop=bakery"
+  },
+  {
    "id": "osm-n6503886670",
    "source": "osm",
    "metier": "coiffure-beaute",
@@ -5239,7 +6049,8 @@
    "horaires": null,
    "lat": 34.746795,
    "lon": 10.762608,
-   "osm": "https://www.openstreetmap.org/node/6503886670"
+   "osm": "https://www.openstreetmap.org/node/6503886670",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n6723512188",
@@ -5255,7 +6066,8 @@
    "horaires": null,
    "lat": 34.750376,
    "lon": 10.767574,
-   "osm": "https://www.openstreetmap.org/node/6723512188"
+   "osm": "https://www.openstreetmap.org/node/6723512188",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n4762496456",
@@ -5271,7 +6083,8 @@
    "horaires": null,
    "lat": 34.741465,
    "lon": 10.753045,
-   "osm": "https://www.openstreetmap.org/node/4762496456"
+   "osm": "https://www.openstreetmap.org/node/4762496456",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6484286030",
@@ -5287,7 +6100,8 @@
    "horaires": null,
    "lat": 34.799453,
    "lon": 10.760763,
-   "osm": "https://www.openstreetmap.org/node/6484286030"
+   "osm": "https://www.openstreetmap.org/node/6484286030",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n4639983053",
@@ -5303,7 +6117,24 @@
    "horaires": null,
    "lat": 34.731208,
    "lon": 10.761147,
-   "osm": "https://www.openstreetmap.org/node/4639983053"
+   "osm": "https://www.openstreetmap.org/node/4639983053",
+   "etiq": "shop=beauty"
+  },
+  {
+   "id": "osm-w839615927",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Confiserie Triki Le Moulin",
+   "nom_ar": "حلويات التريكي الناعورة",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.717705,
+   "lon": 10.731803,
+   "osm": "https://www.openstreetmap.org/way/839615927"
   },
   {
    "id": "osm-n6495103137",
@@ -5319,7 +6150,8 @@
    "horaires": null,
    "lat": 34.778856,
    "lon": 10.777484,
-   "osm": "https://www.openstreetmap.org/node/6495103137"
+   "osm": "https://www.openstreetmap.org/node/6495103137",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n7837253043",
@@ -5335,7 +6167,8 @@
    "horaires": null,
    "lat": 34.753798,
    "lon": 10.710316,
-   "osm": "https://www.openstreetmap.org/node/7837253043"
+   "osm": "https://www.openstreetmap.org/node/7837253043",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n7812476764",
@@ -5351,7 +6184,8 @@
    "horaires": null,
    "lat": 34.812286,
    "lon": 10.761605,
-   "osm": "https://www.openstreetmap.org/node/7812476764"
+   "osm": "https://www.openstreetmap.org/node/7812476764",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6550856496",
@@ -5367,7 +6201,8 @@
    "horaires": null,
    "lat": 34.786113,
    "lon": 10.799809,
-   "osm": "https://www.openstreetmap.org/node/6550856496"
+   "osm": "https://www.openstreetmap.org/node/6550856496",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n6744490248",
@@ -5383,7 +6218,8 @@
    "horaires": null,
    "lat": 34.769394,
    "lon": 10.720747,
-   "osm": "https://www.openstreetmap.org/node/6744490248"
+   "osm": "https://www.openstreetmap.org/node/6744490248",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n7843017601",
@@ -5399,7 +6235,25 @@
    "horaires": null,
    "lat": 34.757182,
    "lon": 10.756238,
-   "osm": "https://www.openstreetmap.org/node/7843017601"
+   "osm": "https://www.openstreetmap.org/node/7843017601",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n14491024565",
+   "source": "osm",
+   "metier": "coiffure-beaute",
+   "nom": "L’ART DE COIFF (Abderrahmen Daoud)",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.773845,
+   "lon": 10.751635,
+   "osm": "https://www.openstreetmap.org/node/14491024565",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n6744490270",
@@ -5415,7 +6269,8 @@
    "horaires": null,
    "lat": 34.774158,
    "lon": 10.715066,
-   "osm": "https://www.openstreetmap.org/node/6744490270"
+   "osm": "https://www.openstreetmap.org/node/6744490270",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n14068058243",
@@ -5431,7 +6286,25 @@
    "horaires": null,
    "lat": 34.793454,
    "lon": 10.776957,
-   "osm": "https://www.openstreetmap.org/node/14068058243"
+   "osm": "https://www.openstreetmap.org/node/14068058243",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n4202109522",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.705739,
+   "lon": 11.202984,
+   "osm": "https://www.openstreetmap.org/node/4202109522",
+   "etiq": "operator=Wezzani shop=bakery"
   },
   {
    "id": "osm-n6499486422",
@@ -5445,9 +6318,10 @@
    "tel": null,
    "site": null,
    "horaires": null,
-   "lat": 34.780116,
-   "lon": 10.794493,
-   "osm": "https://www.openstreetmap.org/node/6499486422"
+   "lat": 34.780099,
+   "lon": 10.794553,
+   "osm": "https://www.openstreetmap.org/node/6499486422",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n9868120543",
@@ -5463,7 +6337,8 @@
    "horaires": null,
    "lat": 34.825454,
    "lon": 10.675551,
-   "osm": "https://www.openstreetmap.org/node/9868120543"
+   "osm": "https://www.openstreetmap.org/node/9868120543",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6495193239",
@@ -5479,7 +6354,25 @@
    "horaires": null,
    "lat": 34.792611,
    "lon": 10.780614,
-   "osm": "https://www.openstreetmap.org/node/6495193239"
+   "osm": "https://www.openstreetmap.org/node/6495193239",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n2500113038",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie Saïda",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.705367,
+   "lon": 11.202525,
+   "osm": "https://www.openstreetmap.org/node/2500113038",
+   "etiq": "shop=confectionery"
   },
   {
    "id": "osm-n6487612200",
@@ -5495,7 +6388,8 @@
    "horaires": null,
    "lat": 34.79988,
    "lon": 10.794182,
-   "osm": "https://www.openstreetmap.org/node/6487612200"
+   "osm": "https://www.openstreetmap.org/node/6487612200",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n7837253012",
@@ -5511,7 +6405,8 @@
    "horaires": null,
    "lat": 34.745271,
    "lon": 10.727276,
-   "osm": "https://www.openstreetmap.org/node/7837253012"
+   "osm": "https://www.openstreetmap.org/node/7837253012",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n2592494042",
@@ -5527,7 +6422,8 @@
    "horaires": null,
    "lat": 34.778034,
    "lon": 10.710957,
-   "osm": "https://www.openstreetmap.org/node/2592494042"
+   "osm": "https://www.openstreetmap.org/node/2592494042",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n7111767627",
@@ -5543,7 +6439,25 @@
    "horaires": null,
    "lat": 34.792953,
    "lon": 10.804148,
-   "osm": "https://www.openstreetmap.org/node/7111767627"
+   "osm": "https://www.openstreetmap.org/node/7111767627",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n506035852",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisserie Ghorbel",
+   "nom_ar": "مرطبات غربال",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.775097,
+   "lon": 10.701607,
+   "osm": "https://www.openstreetmap.org/node/506035852",
+   "etiq": "shop=bakery"
   },
   {
    "id": "osm-n7841268329",
@@ -5559,7 +6473,8 @@
    "horaires": null,
    "lat": 34.791964,
    "lon": 10.716426,
-   "osm": "https://www.openstreetmap.org/node/7841268329"
+   "osm": "https://www.openstreetmap.org/node/7841268329",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6990067937",
@@ -5575,7 +6490,8 @@
    "horaires": null,
    "lat": 34.73651,
    "lon": 10.752886,
-   "osm": "https://www.openstreetmap.org/node/6990067937"
+   "osm": "https://www.openstreetmap.org/node/6990067937",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6744106000",
@@ -5591,7 +6507,8 @@
    "horaires": null,
    "lat": 34.763629,
    "lon": 10.728343,
-   "osm": "https://www.openstreetmap.org/node/6744106000"
+   "osm": "https://www.openstreetmap.org/node/6744106000",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6744490246",
@@ -5607,7 +6524,8 @@
    "horaires": null,
    "lat": 34.768792,
    "lon": 10.720867,
-   "osm": "https://www.openstreetmap.org/node/6744490246"
+   "osm": "https://www.openstreetmap.org/node/6744490246",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n7001680407",
@@ -5623,7 +6541,8 @@
    "horaires": null,
    "lat": 34.753195,
    "lon": 10.778239,
-   "osm": "https://www.openstreetmap.org/node/7001680407"
+   "osm": "https://www.openstreetmap.org/node/7001680407",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n7837764192",
@@ -5639,7 +6558,8 @@
    "horaires": null,
    "lat": 34.757965,
    "lon": 10.700346,
-   "osm": "https://www.openstreetmap.org/node/7837764192"
+   "osm": "https://www.openstreetmap.org/node/7837764192",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6499491182",
@@ -5655,7 +6575,232 @@
    "horaires": null,
    "lat": 34.762871,
    "lon": 10.78214,
-   "osm": "https://www.openstreetmap.org/node/6499491182"
+   "osm": "https://www.openstreetmap.org/node/6499491182",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n8202085705",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de Fetes La Perla",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.106585,
+   "lon": 10.746545,
+   "osm": "https://www.openstreetmap.org/node/8202085705"
+  },
+  {
+   "id": "osm-n7649896310",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle De Fêtes Al Khayma",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.815891,
+   "lon": 10.732241,
+   "osm": "https://www.openstreetmap.org/node/7649896310"
+  },
+  {
+   "id": "osm-n7834686031",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de Fêtes Dream Night",
+   "nom_ar": "دريم نايت",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.688375,
+   "lon": 10.708312,
+   "osm": "https://www.openstreetmap.org/node/7834686031"
+  },
+  {
+   "id": "osm-n8231191111",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de Fêtes El Ons",
+   "nom_ar": "قاعة الأفراح البلدية بالأنس",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.834076,
+   "lon": 10.761997,
+   "osm": "https://www.openstreetmap.org/node/8231191111"
+  },
+  {
+   "id": "osm-w746661925",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de Fêtes Le Capitole",
+   "nom_ar": "قاعة أفراح الكابيتول",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.755859,
+   "lon": 10.779379,
+   "osm": "https://www.openstreetmap.org/way/746661925"
+  },
+  {
+   "id": "osm-w726777217",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de Fêtes Le Forum",
+   "nom_ar": "قاعة أفراح الفوروم",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.76367,
+   "lon": 10.776495,
+   "osm": "https://www.openstreetmap.org/way/726777217"
+  },
+  {
+   "id": "osm-n7834637410",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de Fêtes Lella Mariam",
+   "nom_ar": "قاعة أفراح للة مريم",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.678115,
+   "lon": 10.696858,
+   "osm": "https://www.openstreetmap.org/node/7834637410"
+  },
+  {
+   "id": "osm-n6506186096",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de Fêtes Saïd",
+   "nom_ar": "قاعة أفراح سعيد",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.786931,
+   "lon": 10.70355,
+   "osm": "https://www.openstreetmap.org/node/6506186096"
+  },
+  {
+   "id": "osm-w726145114",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle de Fêtes Toumi",
+   "nom_ar": "قاعة أفراح التومي",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.748279,
+   "lon": 10.764649,
+   "osm": "https://www.openstreetmap.org/way/726145114"
+  },
+  {
+   "id": "osm-n8201932251",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des Fetes Cléopatra",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.939107,
+   "lon": 10.743453,
+   "osm": "https://www.openstreetmap.org/node/8201932251"
+  },
+  {
+   "id": "osm-n6505534521",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des Fêtes Carthage",
+   "nom_ar": "قاعة قرطاج",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.767818,
+   "lon": 10.739756,
+   "osm": "https://www.openstreetmap.org/node/6505534521"
+  },
+  {
+   "id": "osm-n7649896305",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle Des Fêtes Complexe Mariem",
+   "nom_ar": "فضاء مريم",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.831004,
+   "lon": 10.794521,
+   "osm": "https://www.openstreetmap.org/node/7649896305"
+  },
+  {
+   "id": "osm-n7649896311",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle Des Fêtes Masaya",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.801322,
+   "lon": 10.686674,
+   "osm": "https://www.openstreetmap.org/node/7649896311"
+  },
+  {
+   "id": "osm-n14370436325",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des Fêtes Motamarat",
+   "nom_ar": "قاعة أفراح المؤتمرات",
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.757355,
+   "lon": 10.743506,
+   "osm": "https://www.openstreetmap.org/node/14370436325"
   },
   {
    "id": "osm-n7687571271",
@@ -5671,7 +6816,8 @@
    "horaires": null,
    "lat": 34.765197,
    "lon": 10.688474,
-   "osm": "https://www.openstreetmap.org/node/7687571271"
+   "osm": "https://www.openstreetmap.org/node/7687571271",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-w699979285",
@@ -5687,7 +6833,8 @@
    "horaires": null,
    "lat": 34.799911,
    "lon": 10.769055,
-   "osm": "https://www.openstreetmap.org/way/699979285"
+   "osm": "https://www.openstreetmap.org/way/699979285",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n506035851",
@@ -5703,7 +6850,8 @@
    "horaires": null,
    "lat": 34.774574,
    "lon": 10.702059,
-   "osm": "https://www.openstreetmap.org/node/506035851"
+   "osm": "https://www.openstreetmap.org/node/506035851",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n4199003330",
@@ -5719,7 +6867,8 @@
    "horaires": null,
    "lat": 34.70499,
    "lon": 11.201123,
-   "osm": "https://www.openstreetmap.org/node/4199003330"
+   "osm": "https://www.openstreetmap.org/node/4199003330",
+   "etiq": "operator=Amel shop=hairdresser"
   },
   {
    "id": "osm-n4198954144",
@@ -5735,7 +6884,8 @@
    "horaires": "09:00 - 18:30",
    "lat": 34.704862,
    "lon": 11.201882,
-   "osm": "https://www.openstreetmap.org/node/4198954144"
+   "osm": "https://www.openstreetmap.org/node/4198954144",
+   "etiq": "operator=Anis shop=hairdresser"
   },
   {
    "id": "osm-n7687571273",
@@ -5751,7 +6901,8 @@
    "horaires": null,
    "lat": 34.763657,
    "lon": 10.689708,
-   "osm": "https://www.openstreetmap.org/node/7687571273"
+   "osm": "https://www.openstreetmap.org/node/7687571273",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n4639983060",
@@ -5767,7 +6918,8 @@
    "horaires": null,
    "lat": 34.731393,
    "lon": 10.762154,
-   "osm": "https://www.openstreetmap.org/node/4639983060"
+   "osm": "https://www.openstreetmap.org/node/4639983060",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n5427853521",
@@ -5783,7 +6935,8 @@
    "horaires": null,
    "lat": 34.780881,
    "lon": 10.723612,
-   "osm": "https://www.openstreetmap.org/node/5427853521"
+   "osm": "https://www.openstreetmap.org/node/5427853521",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-n7178254585",
@@ -5799,7 +6952,8 @@
    "horaires": null,
    "lat": 34.78024,
    "lon": 10.724232,
-   "osm": "https://www.openstreetmap.org/node/7178254585"
+   "osm": "https://www.openstreetmap.org/node/7178254585",
+   "etiq": "shop=photo"
   },
   {
    "id": "osm-n12182848844",
@@ -5815,7 +6969,8 @@
    "horaires": null,
    "lat": 34.799423,
    "lon": 10.78327,
-   "osm": "https://www.openstreetmap.org/node/12182848844"
+   "osm": "https://www.openstreetmap.org/node/12182848844",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n10725107118",
@@ -5831,7 +6986,8 @@
    "horaires": null,
    "lat": 34.799338,
    "lon": 10.7961,
-   "osm": "https://www.openstreetmap.org/node/10725107118"
+   "osm": "https://www.openstreetmap.org/node/10725107118",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n7687571272",
@@ -5847,7 +7003,8 @@
    "horaires": null,
    "lat": 34.763874,
    "lon": 10.689328,
-   "osm": "https://www.openstreetmap.org/node/7687571272"
+   "osm": "https://www.openstreetmap.org/node/7687571272",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n7836599156",
@@ -5867,6 +7024,23 @@
    "etiq": "shop=pastry"
   },
   {
+   "id": "osm-n13098766402",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Boulangerie & Pâtisserie Flora",
+   "nom_ar": null,
+   "gouvernorat": "sousse",
+   "ville": null,
+   "adresse": "25037196 شارع المنجي قريرة",
+   "tel": null,
+   "site": null,
+   "horaires": "Mo-Su 06:00-22:00",
+   "lat": 35.835638,
+   "lon": 10.601969,
+   "osm": "https://www.openstreetmap.org/node/13098766402",
+   "etiq": "shop=bakery"
+  },
+  {
    "id": "osm-n5469267522",
    "source": "osm",
    "metier": "coiffure-beaute",
@@ -5880,7 +7054,8 @@
    "horaires": "Mo-Su 14:26-22:53",
    "lat": 35.699985,
    "lon": 10.591568,
-   "osm": "https://www.openstreetmap.org/node/5469267522"
+   "osm": "https://www.openstreetmap.org/node/5469267522",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9417746529",
@@ -5896,7 +7071,8 @@
    "horaires": "Tu-Su 08:00-20:00",
    "lat": 35.848247,
    "lon": 10.617919,
-   "osm": "https://www.openstreetmap.org/node/9417746529"
+   "osm": "https://www.openstreetmap.org/node/9417746529",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n5898728735",
@@ -5912,7 +7088,24 @@
    "horaires": "Mo-Sa 08:00-18:00",
    "lat": 35.72905,
    "lon": 10.580229,
-   "osm": "https://www.openstreetmap.org/node/5898728735"
+   "osm": "https://www.openstreetmap.org/node/5898728735",
+   "etiq": "operator=Aymen EL KADHI shop=beauty"
+  },
+  {
+   "id": "osm-n5241644513",
+   "source": "osm",
+   "metier": "photographe",
+   "nom": "Mansour Mathlouthi Photographe et Vidéo professionel",
+   "nom_ar": null,
+   "gouvernorat": "sousse",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.823019,
+   "lon": 10.629975,
+   "osm": "https://www.openstreetmap.org/node/5241644513"
   },
   {
    "id": "osm-n5340200108",
@@ -5928,7 +7121,25 @@
    "horaires": null,
    "lat": 35.869204,
    "lon": 10.60331,
-   "osm": "https://www.openstreetmap.org/node/5340200108"
+   "osm": "https://www.openstreetmap.org/node/5340200108",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-n2140095506",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie",
+   "nom_ar": null,
+   "gouvernorat": "sousse",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.766156,
+   "lon": 10.603629,
+   "osm": "https://www.openstreetmap.org/node/2140095506",
+   "etiq": "shop=bakery"
   },
   {
    "id": "osm-n5127186359",
@@ -5944,7 +7155,25 @@
    "horaires": null,
    "lat": 35.83411,
    "lon": 10.590345,
-   "osm": "https://www.openstreetmap.org/node/5127186359"
+   "osm": "https://www.openstreetmap.org/node/5127186359",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-w141257788",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisserie Les Perles",
+   "nom_ar": null,
+   "gouvernorat": "sousse",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.838496,
+   "lon": 10.623522,
+   "osm": "https://www.openstreetmap.org/way/141257788",
+   "etiq": "shop=bakery"
   },
   {
    "id": "osm-n13098766601",
@@ -5960,7 +7189,8 @@
    "horaires": "Mo-Su 09:00-21:30",
    "lat": 35.849058,
    "lon": 10.608919,
-   "osm": "https://www.openstreetmap.org/node/13098766601"
+   "osm": "https://www.openstreetmap.org/node/13098766601",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n13098765902",
@@ -5976,7 +7206,8 @@
    "horaires": "Mo-Su 09:00-23:00",
    "lat": 35.842575,
    "lon": 10.598535,
-   "osm": "https://www.openstreetmap.org/node/13098765902"
+   "osm": "https://www.openstreetmap.org/node/13098765902",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n13098765601",
@@ -5992,7 +7223,25 @@
    "horaires": "Mo-Su 09:00-18:00",
    "lat": 35.846199,
    "lon": 10.602595,
-   "osm": "https://www.openstreetmap.org/node/13098765601"
+   "osm": "https://www.openstreetmap.org/node/13098765601",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n5127061522",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Raïes - Grossiste pâtisserie, emballages...",
+   "nom_ar": null,
+   "gouvernorat": "sousse",
+   "ville": null,
+   "adresse": "شارع الزعيم ياسر عرفات",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.839743,
+   "lon": 10.597696,
+   "osm": "https://www.openstreetmap.org/node/5127061522",
+   "etiq": "shop=yes"
   },
   {
    "id": "osm-n4464803592",
@@ -6008,7 +7257,8 @@
    "horaires": null,
    "lat": 35.832143,
    "lon": 10.634293,
-   "osm": "https://www.openstreetmap.org/node/4464803592"
+   "osm": "https://www.openstreetmap.org/node/4464803592",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n4853933824",
@@ -6024,7 +7274,24 @@
    "horaires": null,
    "lat": 35.881873,
    "lon": 10.535538,
-   "osm": "https://www.openstreetmap.org/node/4853933824"
+   "osm": "https://www.openstreetmap.org/node/4853933824",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-w799532682",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle des fetes La Palace",
+   "nom_ar": null,
+   "gouvernorat": "sousse",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.888487,
+   "lon": 10.574105,
+   "osm": "https://www.openstreetmap.org/way/799532682"
   },
   {
    "id": "osm-w258578661",
@@ -6040,7 +7307,25 @@
    "horaires": null,
    "lat": 35.849009,
    "lon": 10.611637,
-   "osm": "https://www.openstreetmap.org/way/258578661"
+   "osm": "https://www.openstreetmap.org/way/258578661",
+   "etiq": "craft=photographer"
+  },
+  {
+   "id": "osm-w790430466",
+   "source": "osm",
+   "metier": "coiffure-beaute",
+   "nom": "جراحة التجميل د.كمال العربى",
+   "nom_ar": "جراحة التجميل د.كمال العربى",
+   "gouvernorat": "sousse",
+   "ville": "سوسة",
+   "adresse": "5 شارع الحبيب بورقيبة",
+   "tel": "73220107",
+   "site": null,
+   "horaires": null,
+   "lat": 35.830426,
+   "lon": 10.640165,
+   "osm": "https://www.openstreetmap.org/way/790430466",
+   "etiq": "healthcare:speciality=anaesthetics;plastic_surgery operator=د كمال العربى"
   },
   {
    "id": "osm-n6718921817",
@@ -6056,7 +7341,8 @@
    "horaires": "Mo-Sa 09:00-18:00",
    "lat": 35.914249,
    "lon": 10.574344,
-   "osm": "https://www.openstreetmap.org/node/6718921817"
+   "osm": "https://www.openstreetmap.org/node/6718921817",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n6461651424",
@@ -6072,7 +7358,8 @@
    "horaires": null,
    "lat": 32.928513,
    "lon": 10.449417,
-   "osm": "https://www.openstreetmap.org/node/6461651424"
+   "osm": "https://www.openstreetmap.org/node/6461651424",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n9775178242",
@@ -6088,7 +7375,8 @@
    "horaires": null,
    "lat": 32.927629,
    "lon": 10.447334,
-   "osm": "https://www.openstreetmap.org/node/9775178242"
+   "osm": "https://www.openstreetmap.org/node/9775178242",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n6808467507",
@@ -6104,7 +7392,8 @@
    "horaires": null,
    "lat": 32.927028,
    "lon": 10.449691,
-   "osm": "https://www.openstreetmap.org/node/6808467507"
+   "osm": "https://www.openstreetmap.org/node/6808467507",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9822992922",
@@ -6120,7 +7409,8 @@
    "horaires": null,
    "lat": 32.931073,
    "lon": 10.447036,
-   "osm": "https://www.openstreetmap.org/node/9822992922"
+   "osm": "https://www.openstreetmap.org/node/9822992922",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9825362519",
@@ -6136,7 +7426,8 @@
    "horaires": null,
    "lat": 32.930401,
    "lon": 10.449886,
-   "osm": "https://www.openstreetmap.org/node/9825362519"
+   "osm": "https://www.openstreetmap.org/node/9825362519",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n9831044523",
@@ -6152,7 +7443,8 @@
    "horaires": null,
    "lat": 32.928382,
    "lon": 10.448771,
-   "osm": "https://www.openstreetmap.org/node/9831044523"
+   "osm": "https://www.openstreetmap.org/node/9831044523",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6360067982",
@@ -6168,7 +7460,8 @@
    "horaires": null,
    "lat": 32.92116,
    "lon": 10.463045,
-   "osm": "https://www.openstreetmap.org/node/6360067982"
+   "osm": "https://www.openstreetmap.org/node/6360067982",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9775274672",
@@ -6184,7 +7477,8 @@
    "horaires": null,
    "lat": 32.928913,
    "lon": 10.446461,
-   "osm": "https://www.openstreetmap.org/node/9775274672"
+   "osm": "https://www.openstreetmap.org/node/9775274672",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n6448059826",
@@ -6200,7 +7494,8 @@
    "horaires": null,
    "lat": 32.927492,
    "lon": 10.44784,
-   "osm": "https://www.openstreetmap.org/node/6448059826"
+   "osm": "https://www.openstreetmap.org/node/6448059826",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n9775274663",
@@ -6216,7 +7511,8 @@
    "horaires": null,
    "lat": 32.928807,
    "lon": 10.446308,
-   "osm": "https://www.openstreetmap.org/node/9775274663"
+   "osm": "https://www.openstreetmap.org/node/9775274663",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n6360059002",
@@ -6232,7 +7528,8 @@
    "horaires": null,
    "lat": 32.920642,
    "lon": 10.464145,
-   "osm": "https://www.openstreetmap.org/node/6360059002"
+   "osm": "https://www.openstreetmap.org/node/6360059002",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n6360059005",
@@ -6248,7 +7545,8 @@
    "horaires": null,
    "lat": 32.919962,
    "lon": 10.465019,
-   "osm": "https://www.openstreetmap.org/node/6360059005"
+   "osm": "https://www.openstreetmap.org/node/6360059005",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n14266624786",
@@ -6264,7 +7562,8 @@
    "horaires": null,
    "lat": 33.098762,
    "lon": 10.313186,
-   "osm": "https://www.openstreetmap.org/node/14266624786"
+   "osm": "https://www.openstreetmap.org/node/14266624786",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n14266624785",
@@ -6280,7 +7579,8 @@
    "horaires": null,
    "lat": 33.059198,
    "lon": 10.331546,
-   "osm": "https://www.openstreetmap.org/node/14266624785"
+   "osm": "https://www.openstreetmap.org/node/14266624785",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-w742971624",
@@ -6296,7 +7596,8 @@
    "horaires": null,
    "lat": 33.05934,
    "lon": 10.338242,
-   "osm": "https://www.openstreetmap.org/way/742971624"
+   "osm": "https://www.openstreetmap.org/way/742971624",
+   "etiq": "operator=Messaoud shop=pastry"
   },
   {
    "id": "osm-n6360059003",
@@ -6312,7 +7613,8 @@
    "horaires": null,
    "lat": 32.920858,
    "lon": 10.4637,
-   "osm": "https://www.openstreetmap.org/node/6360059003"
+   "osm": "https://www.openstreetmap.org/node/6360059003",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-w1070624923",
@@ -6328,7 +7630,24 @@
    "horaires": null,
    "lat": 32.929237,
    "lon": 10.449906,
-   "osm": "https://www.openstreetmap.org/way/1070624923"
+   "osm": "https://www.openstreetmap.org/way/1070624923",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n5079158921",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Patisserie du Sud",
+   "nom_ar": null,
+   "gouvernorat": "tataouine",
+   "ville": null,
+   "adresse": "bourguiba",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 32.66649,
+   "lon": 10.579196,
+   "osm": "https://www.openstreetmap.org/node/5079158921"
   },
   {
    "id": "osm-n9775178261",
@@ -6344,7 +7663,8 @@
    "horaires": null,
    "lat": 32.927875,
    "lon": 10.446268,
-   "osm": "https://www.openstreetmap.org/node/9775178261"
+   "osm": "https://www.openstreetmap.org/node/9775178261",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n9775178253",
@@ -6360,7 +7680,8 @@
    "horaires": null,
    "lat": 32.927828,
    "lon": 10.446628,
-   "osm": "https://www.openstreetmap.org/node/9775178253"
+   "osm": "https://www.openstreetmap.org/node/9775178253",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9822861709",
@@ -6376,7 +7697,8 @@
    "horaires": null,
    "lat": 32.930181,
    "lon": 10.445557,
-   "osm": "https://www.openstreetmap.org/node/9822861709"
+   "osm": "https://www.openstreetmap.org/node/9822861709",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9822861710",
@@ -6392,7 +7714,8 @@
    "horaires": null,
    "lat": 32.930205,
    "lon": 10.445495,
-   "osm": "https://www.openstreetmap.org/node/9822861710"
+   "osm": "https://www.openstreetmap.org/node/9822861710",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9822984992",
@@ -6408,7 +7731,8 @@
    "horaires": null,
    "lat": 32.930723,
    "lon": 10.447118,
-   "osm": "https://www.openstreetmap.org/node/9822984992"
+   "osm": "https://www.openstreetmap.org/node/9822984992",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9825362561",
@@ -6424,7 +7748,8 @@
    "horaires": null,
    "lat": 32.929315,
    "lon": 10.45011,
-   "osm": "https://www.openstreetmap.org/node/9825362561"
+   "osm": "https://www.openstreetmap.org/node/9825362561",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9825362650",
@@ -6440,7 +7765,8 @@
    "horaires": null,
    "lat": 32.930314,
    "lon": 10.450884,
-   "osm": "https://www.openstreetmap.org/node/9825362650"
+   "osm": "https://www.openstreetmap.org/node/9825362650",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9776458059",
@@ -6456,7 +7782,8 @@
    "horaires": null,
    "lat": 32.928597,
    "lon": 10.447313,
-   "osm": "https://www.openstreetmap.org/node/9776458059"
+   "osm": "https://www.openstreetmap.org/node/9776458059",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9775178259",
@@ -6472,7 +7799,8 @@
    "horaires": null,
    "lat": 32.927878,
    "lon": 10.446422,
-   "osm": "https://www.openstreetmap.org/node/9775178259"
+   "osm": "https://www.openstreetmap.org/node/9775178259",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9775178248",
@@ -6488,7 +7816,24 @@
    "horaires": null,
    "lat": 32.927719,
    "lon": 10.447015,
-   "osm": "https://www.openstreetmap.org/node/9775178248"
+   "osm": "https://www.openstreetmap.org/node/9775178248",
+   "etiq": "craft=photographer"
+  },
+  {
+   "id": "osm-n9825362651",
+   "source": "osm",
+   "metier": "photographe",
+   "nom": "studio photographe",
+   "nom_ar": null,
+   "gouvernorat": "tataouine",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 32.930299,
+   "lon": 10.450878,
+   "osm": "https://www.openstreetmap.org/node/9825362651"
   },
   {
    "id": "osm-w878933063",
@@ -6504,7 +7849,8 @@
    "horaires": null,
    "lat": 33.05289,
    "lon": 10.32164,
-   "osm": "https://www.openstreetmap.org/way/878933063"
+   "osm": "https://www.openstreetmap.org/way/878933063",
+   "etiq": "operator=Gurrida"
   },
   {
    "id": "osm-n6461651423",
@@ -6520,7 +7866,8 @@
    "horaires": null,
    "lat": 32.928715,
    "lon": 10.448887,
-   "osm": "https://www.openstreetmap.org/node/6461651423"
+   "osm": "https://www.openstreetmap.org/node/6461651423",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n9775184709",
@@ -6536,7 +7883,8 @@
    "horaires": null,
    "lat": 32.92708,
    "lon": 10.447349,
-   "osm": "https://www.openstreetmap.org/node/9775184709"
+   "osm": "https://www.openstreetmap.org/node/9775184709",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n9825362566",
@@ -6552,7 +7900,8 @@
    "horaires": null,
    "lat": 32.929423,
    "lon": 10.450198,
-   "osm": "https://www.openstreetmap.org/node/9825362566"
+   "osm": "https://www.openstreetmap.org/node/9825362566",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9823138017",
@@ -6568,7 +7917,8 @@
    "horaires": null,
    "lat": 32.930456,
    "lon": 10.450227,
-   "osm": "https://www.openstreetmap.org/node/9823138017"
+   "osm": "https://www.openstreetmap.org/node/9823138017",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n9775178247",
@@ -6584,7 +7934,8 @@
    "horaires": null,
    "lat": 32.927723,
    "lon": 10.446978,
-   "osm": "https://www.openstreetmap.org/node/9775178247"
+   "osm": "https://www.openstreetmap.org/node/9775178247",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n9775184715",
@@ -6600,7 +7951,8 @@
    "horaires": null,
    "lat": 32.926995,
    "lon": 10.446958,
-   "osm": "https://www.openstreetmap.org/node/9775184715"
+   "osm": "https://www.openstreetmap.org/node/9775184715",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n9823421793",
@@ -6616,7 +7968,8 @@
    "horaires": null,
    "lat": 32.92716,
    "lon": 10.448516,
-   "osm": "https://www.openstreetmap.org/node/9823421793"
+   "osm": "https://www.openstreetmap.org/node/9823421793",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n11136446212",
