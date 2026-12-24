@@ -2220,7 +2220,8 @@
    "horaires": null,
    "lat": 33.886452,
    "lon": 10.103954,
-   "osm": "https://www.openstreetmap.org/node/5062665333"
+   "osm": "https://www.openstreetmap.org/node/5062665333",
+   "etiq": "shop=beauty"
   },
   {
    "id": "osm-n13103732844",
@@ -2236,7 +2237,42 @@
    "horaires": null,
    "lat": 33.618156,
    "lon": 10.291594,
-   "osm": "https://www.openstreetmap.org/node/13103732844"
+   "osm": "https://www.openstreetmap.org/node/13103732844",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-n2532034743",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Mouratibat",
+   "nom_ar": "مرطبات",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.979358,
+   "lon": 9.977272,
+   "osm": "https://www.openstreetmap.org/node/2532034743",
+   "etiq": "shop=supermarket"
+  },
+  {
+   "id": "osm-n4195946493",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisserie Abdallah Zrigui",
+   "nom_ar": "مرطبات عبدالله الزريقي",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": "Avenue Farhat Hached",
+   "tel": "98264876",
+   "site": null,
+   "horaires": null,
+   "lat": 33.885633,
+   "lon": 10.099429,
+   "osm": "https://www.openstreetmap.org/node/4195946493",
+   "etiq": "shop=confectionery"
   },
   {
    "id": "osm-n13445017249",
@@ -2252,7 +2288,8 @@
    "horaires": null,
    "lat": 33.612223,
    "lon": 10.29283,
-   "osm": "https://www.openstreetmap.org/node/13445017249"
+   "osm": "https://www.openstreetmap.org/node/13445017249",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n13167662200",
@@ -2268,7 +2305,8 @@
    "horaires": null,
    "lat": 33.623163,
    "lon": 10.282588,
-   "osm": "https://www.openstreetmap.org/node/13167662200"
+   "osm": "https://www.openstreetmap.org/node/13167662200",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n1901345362",
@@ -2284,7 +2322,59 @@
    "horaires": "Tu-Su 08:00-22:00",
    "lat": 33.983546,
    "lon": 9.980624,
-   "osm": "https://www.openstreetmap.org/node/1901345362"
+   "osm": "https://www.openstreetmap.org/node/1901345362",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-n1898074780",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "المرطبات التونسية",
+   "nom_ar": "المرطبات التونسية",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.981443,
+   "lon": 9.970861,
+   "osm": "https://www.openstreetmap.org/node/1898074780",
+   "etiq": "shop=convenience"
+  },
+  {
+   "id": "osm-n1901260915",
+   "source": "osm",
+   "metier": "photographe",
+   "nom": "ستوديو الجمهورية",
+   "nom_ar": "ستوديو الجمهورية",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.98173,
+   "lon": 9.970646,
+   "osm": "https://www.openstreetmap.org/node/1901260915",
+   "etiq": "shop=photo_studio"
+  },
+  {
+   "id": "osm-n2204181330",
+   "source": "osm",
+   "metier": "photographe",
+   "nom": "ستوديو يونس",
+   "nom_ar": "ستوديو يونس",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.984444,
+   "lon": 9.972008,
+   "osm": "https://www.openstreetmap.org/node/2204181330",
+   "etiq": "shop=photo_studio"
   },
   {
    "id": "osm-n2203252235",
@@ -2300,7 +2390,8 @@
    "horaires": null,
    "lat": 33.984252,
    "lon": 9.97079,
-   "osm": "https://www.openstreetmap.org/node/2203252235"
+   "osm": "https://www.openstreetmap.org/node/2203252235",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n1912723125",
@@ -2316,7 +2407,178 @@
    "horaires": null,
    "lat": 33.984099,
    "lon": 9.966686,
-   "osm": "https://www.openstreetmap.org/node/1912723125"
+   "osm": "https://www.openstreetmap.org/node/1912723125",
+   "etiq": "shop=hairdresser"
+  },
+  {
+   "id": "osm-n1923650129",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات",
+   "nom_ar": "مرطبات",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.982923,
+   "lon": 9.976377,
+   "osm": "https://www.openstreetmap.org/node/1923650129",
+   "etiq": "shop=confectionery"
+  },
+  {
+   "id": "osm-n2213411525",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات",
+   "nom_ar": "مرطبات",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.978603,
+   "lon": 9.978872,
+   "osm": "https://www.openstreetmap.org/node/2213411525",
+   "etiq": "shop=confectionery"
+  },
+  {
+   "id": "osm-n1909310082",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات الجنوب",
+   "nom_ar": "مرطبات الجنوب",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.983618,
+   "lon": 9.979548,
+   "osm": "https://www.openstreetmap.org/node/1909310082",
+   "etiq": "shop=convenience"
+  },
+  {
+   "id": "osm-n2203175912",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات الشرق",
+   "nom_ar": "مرطبات الشرق",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.981627,
+   "lon": 9.972738,
+   "osm": "https://www.openstreetmap.org/node/2203175912",
+   "etiq": "shop=confectionery"
+  },
+  {
+   "id": "osm-n1912213085",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات المدينة",
+   "nom_ar": "مرطبات المدينة",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.984781,
+   "lon": 9.972449,
+   "osm": "https://www.openstreetmap.org/node/1912213085",
+   "etiq": "shop=confectionery"
+  },
+  {
+   "id": "osm-n1912684003",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات الواحة",
+   "nom_ar": "مرطبات الواحة",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.985044,
+   "lon": 9.959713,
+   "osm": "https://www.openstreetmap.org/node/1912684003",
+   "etiq": "shop=confectionery"
+  },
+  {
+   "id": "osm-n2203175913",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات الواحة",
+   "nom_ar": "مرطبات الواحة",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.98546,
+   "lon": 9.959121,
+   "osm": "https://www.openstreetmap.org/node/2203175913",
+   "etiq": "shop=confectionery"
+  },
+  {
+   "id": "osm-n1902036073",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات فاضل",
+   "nom_ar": "مرطبات فاضل",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.984132,
+   "lon": 9.965688,
+   "osm": "https://www.openstreetmap.org/node/1902036073",
+   "etiq": "shop=confectionery"
+  },
+  {
+   "id": "osm-n1918678674",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "مرطبات فلة",
+   "nom_ar": "مرطبات فلة",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.981591,
+   "lon": 9.973152,
+   "osm": "https://www.openstreetmap.org/node/1918678674",
+   "etiq": "shop=confectionery"
+  },
+  {
+   "id": "osm-n1902036095",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "معمل الصحبي قايد للحلويات",
+   "nom_ar": "معمل الصحبي قايد للحلويات",
+   "gouvernorat": "gabes",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.983755,
+   "lon": 9.971841,
+   "osm": "https://www.openstreetmap.org/node/1902036095",
+   "etiq": "shop=confectionery"
   },
   {
    "id": "osm-n3206628020",
@@ -10158,7 +10420,8 @@
    "horaires": null,
    "lat": 36.350021,
    "lon": 10.206408,
-   "osm": "https://www.openstreetmap.org/node/1855121398"
+   "osm": "https://www.openstreetmap.org/node/1855121398",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n12871486501",
@@ -10174,7 +10437,8 @@
    "horaires": null,
    "lat": 36.399231,
    "lon": 10.147222,
-   "osm": "https://www.openstreetmap.org/node/12871486501"
+   "osm": "https://www.openstreetmap.org/node/12871486501",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-w993267039",
@@ -10190,7 +10454,8 @@
    "horaires": null,
    "lat": 36.350014,
    "lon": 10.2068,
-   "osm": "https://www.openstreetmap.org/way/993267039"
+   "osm": "https://www.openstreetmap.org/way/993267039",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-w998264066",
@@ -10206,7 +10471,8 @@
    "horaires": null,
    "lat": 36.351245,
    "lon": 10.209104,
-   "osm": "https://www.openstreetmap.org/way/998264066"
+   "osm": "https://www.openstreetmap.org/way/998264066",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n9259604859",
@@ -10222,7 +10488,8 @@
    "horaires": "Th-Su 09:00-21:00",
    "lat": 36.350205,
    "lon": 10.21033,
-   "osm": "https://www.openstreetmap.org/node/9259604859"
+   "osm": "https://www.openstreetmap.org/node/9259604859",
+   "etiq": "operator=حسني shop=hairdresser"
   },
   {
    "id": "osm-w995318554",
@@ -10238,7 +10505,8 @@
    "horaires": "09:00-21:00",
    "lat": 36.349455,
    "lon": 10.210884,
-   "osm": "https://www.openstreetmap.org/way/995318554"
+   "osm": "https://www.openstreetmap.org/way/995318554",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n9259604854",
@@ -10254,7 +10522,8 @@
    "horaires": "Mo-Su 09:00-21:00",
    "lat": 36.351667,
    "lon": 10.207997,
-   "osm": "https://www.openstreetmap.org/node/9259604854"
+   "osm": "https://www.openstreetmap.org/node/9259604854",
+   "etiq": "shop=photo"
   }
  ]
 }
