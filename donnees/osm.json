@@ -2594,7 +2594,25 @@
    "horaires": null,
    "lat": 34.417264,
    "lon": 8.789447,
-   "osm": "https://www.openstreetmap.org/node/3206628020"
+   "osm": "https://www.openstreetmap.org/node/3206628020",
+   "etiq": "craft=photographer"
+  },
+  {
+   "id": "osm-n3191865667",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Pâtisserie",
+   "nom_ar": null,
+   "gouvernorat": "gafsa",
+   "ville": "قفصة",
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.41777,
+   "lon": 8.790318,
+   "osm": "https://www.openstreetmap.org/node/3191865667",
+   "etiq": "shop=confectionery"
   },
   {
    "id": "osm-w270175337",
@@ -2610,7 +2628,8 @@
    "horaires": null,
    "lat": 34.540976,
    "lon": 9.257656,
-   "osm": "https://www.openstreetmap.org/way/270175337"
+   "osm": "https://www.openstreetmap.org/way/270175337",
+   "etiq": "shop=hairdresser"
   },
   {
    "id": "osm-n5851663974",
@@ -2626,7 +2645,8 @@
    "horaires": null,
    "lat": 34.396791,
    "lon": 8.80443,
-   "osm": "https://www.openstreetmap.org/node/5851663974"
+   "osm": "https://www.openstreetmap.org/node/5851663974",
+   "etiq": "craft=photographer"
   },
   {
    "id": "osm-n12941195783",
@@ -3737,7 +3757,24 @@
    "horaires": null,
    "lat": 35.462678,
    "lon": 11.040582,
-   "osm": "https://www.openstreetmap.org/node/11120005825"
+   "osm": "https://www.openstreetmap.org/node/11120005825",
+   "etiq": "shop=pastry"
+  },
+  {
+   "id": "osm-n7814962466",
+   "source": "osm",
+   "metier": "salle-des-fetes",
+   "nom": "Salle Des Fêtes Honeymoon",
+   "nom_ar": null,
+   "gouvernorat": "mahdia",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.48087,
+   "lon": 11.052855,
+   "osm": "https://www.openstreetmap.org/node/7814962466"
   },
   {
    "id": "osm-n11127374803",
@@ -3753,7 +3790,8 @@
    "horaires": null,
    "lat": 35.469227,
    "lon": 11.043216,
-   "osm": "https://www.openstreetmap.org/node/11127374803"
+   "osm": "https://www.openstreetmap.org/node/11127374803",
+   "etiq": "shop=pastry"
   },
   {
    "id": "osm-n13097652097",
