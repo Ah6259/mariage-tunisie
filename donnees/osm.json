@@ -9321,6 +9321,23 @@
    "etiq": "shop=beauty"
   },
   {
+   "id": "osm-n14503503230",
+   "source": "osm",
+   "metier": "patisserie",
+   "nom": "Palet Royal l'Aouina",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "العوينة",
+   "adresse": "Avenue de l'Environnement",
+   "tel": "50667829",
+   "site": null,
+   "horaires": null,
+   "lat": 36.86065,
+   "lon": 10.26093,
+   "osm": "https://www.openstreetmap.org/node/14503503230",
+   "etiq": "shop=pastry"
+  },
+  {
    "id": "osm-n6291662859",
    "source": "osm",
    "metier": "coiffure-beaute",
